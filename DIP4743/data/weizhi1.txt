@@ -1,0 +1,11 @@
+Nucleus	809
+Mitochondrion	173
+Cytosol	138
+Endoplasmicreticulum	137
+Cytoskeleton	95
+Golgiapparatus	61
+Plasmamembrane	53
+Endosome	22
+Vacuole	19
+Peroxisome	4
+Extracellularspace	1
