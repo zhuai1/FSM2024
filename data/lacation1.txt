@@ -1,0 +1,5093 @@
+Q0050	Mitochondrion					
+Q0080	Mitochondrion					
+Q0085	Mitochondrion					
+Q0130	Mitochondrion					
+Q0250	Mitochondrion					
+Q0275	Mitochondrion					
+R0020C	Nucleus					
+R0030W	Nucleus					
+YAL001C	Mitochondrion	 Nucleus				
+YAL002W	Golgiapparatus	 Endosome				
+YAL003W						
+YAL004W						
+YAL005C	Plasmamembrane	 Vacuole	 Extracellularspace	 Nucleus		
+YAL007C	Endoplasmicreticulum	 Golgiapparatus	 Nucleus			
+YAL009W	Endoplasmicreticulum	 Nucleus				
+YAL010C	Endoplasmicreticulum	 Mitochondrion	 Nucleus			
+YAL011W	Mitochondrion	 Nucleus				
+YAL012W	Nucleus					
+YAL013W	Nucleus					
+YAL014C	Endosome					
+YAL015C	Nucleus	 Mitochondrion				
+YAL016W	Cytoskeleton	 Nucleus				
+YAL017W						
+YAL018C						
+YAL019W	Nucleus	 Mitochondrion				
+YAL021C	Nucleus					
+YAL022C	Vacuole					
+YAL023C	Endoplasmicreticulum	 Nucleus				
+YAL024C						
+YAL025C	Nucleus					
+YAL026C	Golgiapparatus					
+YAL027W	Nucleus					
+YAL028W	Nucleus	 Endoplasmicreticulum				
+YAL029C	Mitochondrion	 Cytoskeleton				
+YAL030W	Plasmamembrane	 Endosome	 Golgiapparatus			
+YAL031C						
+YAL032C	Nucleus					
+YAL033W	Nucleus					
+YAL034C						
+YAL034W-A	Cytoskeleton	 Nucleus				
+YAL035W	Mitochondrion	 Cytosol				
+YAL036C						
+YAL038W	Plasmamembrane					
+YAL040C	Nucleus					
+YAL041W	Nucleus					
+YAL042W	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YAL043C	Nucleus					
+YAL045C						
+YAL047C	Cytoskeleton					
+YAL048C	Endoplasmicreticulum	 Mitochondrion	 Nucleus			
+YAL049C						
+YAL051W	Nucleus					
+YAL053W	Endoplasmicreticulum	 Nucleus				
+YAL054C	Nucleus	 Mitochondrion	 Cytosol	 Endoplasmicreticulum		
+YAL055W	Peroxisome					
+YAL056W	Mitochondrion	 Plasmamembrane				
+YAL058W	Nucleus	 Endoplasmicreticulum				
+YAL059W	Nucleus					
+YAL060W						
+YAL061W	Nucleus					
+YAL062W	Mitochondrion	 Nucleus				
+YAL063C-A						
+YAL064W						
+YAL064W-B						
+YAL066W						
+YAL067C						
+YAL069W						
+YAR002C-A	Endoplasmicreticulum	 Mitochondrion	 Golgiapparatus	 Nucleus		
+YAR002W	Nucleus	 Cytosol				
+YAR003W	Nucleus					
+YAR007C	Nucleus	 Cytosol				
+YAR008W	Nucleus	 Mitochondrion				
+YAR014C	Nucleus					
+YAR018C						
+YAR019C	Cytoskeleton					
+YAR023C						
+YAR027W	Nucleus	 Plasmamembrane				
+YAR028W	Vacuole					
+YAR030C						
+YAR031W	Plasmamembrane	 Endoplasmicreticulum				
+YAR033W	Golgiapparatus	 Endoplasmicreticulum	 Plasmamembrane			
+YAR035W	Mitochondrion					
+YAR042W	Endosome	 Endoplasmicreticulum	 Nucleus	 Golgiapparatus		
+YAR047C						
+YAR064W						
+YAR066W	Plasmamembrane					
+YAR068W						
+YAR069C						
+YAR071W	Extracellular space					
+YAR073W						
+YBL001C	Nucleus					
+YBL002W	Nucleus					
+YBL003C	Nucleus					
+YBL004W	Nucleus					
+YBL005W	Nucleus					
+YBL005W-B	Nucleus					
+YBL006C	Nucleus					
+YBL007C	Nucleus	 Cytoskeleton	 Endosome	 Plasmamembrane		
+YBL008W	Nucleus					
+YBL009W						
+YBL010C	Nucleus					
+YBL013W	Mitochondrion					
+YBL014C	Nucleus					
+YBL015W	Mitochondrion	 Cytosol				
+YBL016W	Mitochondrion	 Nucleus				
+YBL017C	Golgiapparatus	 Endosome				
+YBL018C	Nucleus	 Cytosol				
+YBL019W	Nucleus					
+YBL020W	Nucleus	 Endoplasmicreticulum				
+YBL021C	Nucleus					
+YBL022C	Mitochondrion					
+YBL023C	Nucleus					
+YBL024W	Nucleus					
+YBL025W	Nucleus					
+YBL026W	Nucleus					
+YBL027W	Cytosol					
+YBL029W	Nucleus					
+YBL030C	Mitochondrion					
+YBL031W	Cytoskeleton	 Nucleus				
+YBL032W	Nucleus					
+YBL033C	Nucleus					
+YBL034C	Cytoskeleton	 Nucleus				
+YBL035C	Nucleus					
+YBL036C						
+YBL037W	Plasmamembrane					
+YBL038W	Mitochondrion					
+YBL039C						
+YBL040C	Nucleus	 Endoplasmicreticulum				
+YBL041W	Endoplasmicreticulum	 Cytosol	 Nucleus			
+YBL042C	Plasmamembrane					
+YBL043W						
+YBL044W						
+YBL045C	Mitochondrion					
+YBL046W	Nucleus					
+YBL047C	Cytoskeleton					
+YBL049W						
+YBL050W	Vacuole	 Cytosol				
+YBL051C						
+YBL052C	Nucleus					
+YBL053W						
+YBL054W	Nucleus					
+YBL056W	Nucleus					
+YBL058W	Nucleus					
+YBL059W	Mitochondrion					
+YBL061C	Plasmamembrane					
+YBL063W	Nucleus	 Cytoskeleton				
+YBL064C	Mitochondrion					
+YBL065W						
+YBL066C	Nucleus					
+YBL067C						
+YBL068W						
+YBL071C						
+YBL072C	Cytosol					
+YBL074C	Nucleus					
+YBL075C	Cytosol					
+YBL076C	Cytosol					
+YBL078C	Vacuole	 Cytosol				
+YBL079W	Nucleus					
+YBL080C	Mitochondrion					
+YBL081W						
+YBL082C	Nucleus	 Endoplasmicreticulum				
+YBL084C	Nucleus					
+YBL085W	Plasmamembrane					
+YBL086C						
+YBL088C	Nucleus	 Mitochondrion				
+YBL089W	Vacuole					
+YBL090W	Mitochondrion					
+YBL091C	Nucleus					
+YBL092W	Cytosol					
+YBL093C	Nucleus					
+YBL094C						
+YBL095W	Mitochondrion					
+YBL097W	Nucleus					
+YBL098W	Mitochondrion					
+YBL099W	Mitochondrion					
+YBL100C						
+YBL100W-A	Nucleus					
+YBL101C						
+YBL102W	Golgiapparatus					
+YBL103C	Nucleus					
+YBL104C	Vacuole					
+YBL105C	Nucleus	 Cytoskeleton	 Plasmamembrane			
+YBL106C	Plasmamembrane					
+YBL107C	Mitochondrion					
+YBL108W						
+YBL112C						
+YBL113C						
+YBR001C	Mitochondrion					
+YBR003W	Mitochondrion					
+YBR004C	Nucleus	 Mitochondrion	 Endoplasmicreticulum			
+YBR006W						
+YBR007C						
+YBR008C	Nucleus	 Plasmamembrane				
+YBR010W	Nucleus					
+YBR011C	Nucleus					
+YBR012C						
+YBR012W-B	Nucleus					
+YBR013C						
+YBR014C	Vacuole	 Endoplasmicreticulum	 Nucleus	 Golgiapparatus		
+YBR015C	Golgiapparatus					
+YBR017C	Cytosol					
+YBR018C						
+YBR019C	Cytosol					
+YBR020W						
+YBR021W	Plasmamembrane					
+YBR023C						
+YBR024W	Mitochondrion					
+YBR025C						
+YBR027C						
+YBR028C						
+YBR029C	Endoplasmicreticulum	 Plasmamembrane	 Nucleus	 Golgiapparatus		
+YBR033W	Nucleus					
+YBR034C	Nucleus					
+YBR035C	Mitochondrion					
+YBR036C	Nucleus	 Endoplasmicreticulum				
+YBR037C	Mitochondrion					
+YBR038W						
+YBR039W	Mitochondrion					
+YBR040W						
+YBR041W	Endoplasmicreticulum	 Plasmamembrane	 Peroxisome			
+YBR042C						
+YBR043C	Plasmamembrane					
+YBR044C	Mitochondrion					
+YBR045C						
+YBR047W	Mitochondrion					
+YBR049C	Nucleus					
+YBR050C						
+YBR052C						
+YBR053C						
+YBR054W	Mitochondrion					
+YBR055C	Nucleus					
+YBR056W	Mitochondrion					
+YBR057C	Nucleus					
+YBR058C	Nucleus					
+YBR058C-A	Endoplasmicreticulum	 Nucleus				
+YBR059C						
+YBR060C	Nucleus					
+YBR061C						
+YBR063C						
+YBR064W						
+YBR065C	Nucleus					
+YBR066C	Nucleus					
+YBR067C	Extracellular space					
+YBR068C	Plasmamembrane					
+YBR069C	Plasmamembrane					
+YBR070C	Nucleus	 Endoplasmicreticulum				
+YBR072W	Nucleus					
+YBR073W	Nucleus					
+YBR074W	Vacuole					
+YBR076W						
+YBR077C	Vacuole	 Endosome				
+YBR078W	Extracellular space	 Mitochondrion	 Plasmamembrane			
+YBR079C						
+YBR080C	Golgiapparatus					
+YBR081C	Nucleus	 Mitochondrion				
+YBR082C						
+YBR083W	Nucleus					
+YBR084W	Mitochondrion					
+YBR085W	Mitochondrion					
+YBR086C	Endoplasmicreticulum	 Plasmamembrane				
+YBR087W	Nucleus					
+YBR088C	Nucleus					
+YBR089C-A	Nucleus					
+YBR089W						
+YBR090C	Nucleus					
+YBR091C	Mitochondrion					
+YBR093C	Extracellular space					
+YBR094W						
+YBR095C	Nucleus	 Cytosol				
+YBR096W	Endoplasmicreticulum					
+YBR097W	Endosome	 Cytosol	 Vacuole	 Mitochondrion	 Golgiapparatus	 Nucleus
+YBR098W	Nucleus					
+YBR099C						
+YBR101C	Cytosol					
+YBR102C						
+YBR103W	Nucleus					
+YBR105C						
+YBR106W	Mitochondrion					
+YBR107C	Nucleus					
+YBR108W	Cytoskeleton					
+YBR109C	Cytoskeleton					
+YBR109W-A						
+YBR110W	Nucleus	 Endoplasmicreticulum				
+YBR111W-A	Nucleus					
+YBR112C	Nucleus					
+YBR113W						
+YBR114W	Nucleus					
+YBR115C						
+YBR116C						
+YBR117C	Nucleus					
+YBR118W	Cytoskeleton					
+YBR119W	Nucleus					
+YBR120C	Mitochondrion					
+YBR121C	Mitochondrion					
+YBR122C	Mitochondrion					
+YBR123C	Nucleus					
+YBR124W						
+YBR125C						
+YBR126C						
+YBR127C	Vacuole					
+YBR128C	Cytosol	 Vacuole				
+YBR129C	Mitochondrion					
+YBR130C	Endoplasmicreticulum	 Nucleus				
+YBR131W	Vacuole	 Endosome				
+YBR132C	Nucleus	 Vacuole	 Plasmamembrane	 Endoplasmicreticulum		
+YBR133C	Cytoskeleton					
+YBR134W						
+YBR135W	Nucleus					
+YBR136W	Nucleus	 Mitochondrion				
+YBR137W	Cytosol					
+YBR138C						
+YBR139W	Vacuole					
+YBR140C	Mitochondrion	 Plasmamembrane				
+YBR141C	Nucleus					
+YBR142W	Nucleus					
+YBR143C	Cytosol					
+YBR144C						
+YBR145W	Nucleus					
+YBR146W	Mitochondrion					
+YBR149W	Cytosol					
+YBR150C	Mitochondrion	 Nucleus				
+YBR152W	Cytosol	 Nucleus				
+YBR154C	Nucleus					
+YBR155W						
+YBR156C	Nucleus	 Cytoskeleton				
+YBR157C						
+YBR158W	Nucleus					
+YBR159W	Endoplasmicreticulum	 Nucleus				
+YBR160W	Endoplasmicreticulum	 Nucleus				
+YBR161W	Vacuole					
+YBR162C	Vacuole	 Extracellularspace				
+YBR162W-A	Nucleus	 Endoplasmicreticulum				
+YBR163W	Mitochondrion					
+YBR166C						
+YBR167C	Nucleus					
+YBR168W	Peroxisome					
+YBR169C						
+YBR170C	Mitochondrion	 Nucleus	 Endoplasmicreticulum			
+YBR171W	Endoplasmicreticulum	 Nucleus				
+YBR172C	Nucleus	 Endoplasmicreticulum				
+YBR173C	Nucleus					
+YBR174C						
+YBR175W	Nucleus					
+YBR176W	Mitochondrion					
+YBR177C	Mitochondrion					
+YBR178W						
+YBR179C	Mitochondrion					
+YBR180W						
+YBR182C	Nucleus					
+YBR183W	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YBR184W						
+YBR185C	Mitochondrion					
+YBR186W	Nucleus					
+YBR187W	Vacuole	 Golgiapparatus				
+YBR188C	Nucleus					
+YBR190W						
+YBR192W	Mitochondrion					
+YBR193C	Nucleus					
+YBR194W						
+YBR195C	Nucleus					
+YBR196C	Mitochondrion	 Plasmamembrane				
+YBR197C	Nucleus					
+YBR198C	Nucleus					
+YBR199W	Golgiapparatus					
+YBR200W	Cytoskeleton	 Mitochondrion				
+YBR201W	Endoplasmicreticulum	 Nucleus				
+YBR202W	Nucleus					
+YBR203W	Mitochondrion					
+YBR204C						
+YBR205W	Vacuole	 Nucleus				
+YBR207W	Vacuole	 Plasmamembrane				
+YBR208C						
+YBR209W						
+YBR211C	Cytoskeleton	 Nucleus				
+YBR212W	Nucleus					
+YBR213W						
+YBR214W						
+YBR215W	Nucleus					
+YBR216C						
+YBR217W						
+YBR218C	Cytosol					
+YBR219C						
+YBR220C						
+YBR221C	Mitochondrion					
+YBR222C	Peroxisome					
+YBR223C	Nucleus					
+YBR225W						
+YBR226C						
+YBR227C	Mitochondrion					
+YBR228W	Nucleus					
+YBR229C	Endoplasmicreticulum	 Mitochondrion				
+YBR230C	Mitochondrion					
+YBR231C	Cytosol	 Nucleus				
+YBR233W	Nucleus					
+YBR234C	Cytoskeleton					
+YBR235W	Vacuole					
+YBR236C	Cytosol	 Nucleus				
+YBR237W	Nucleus					
+YBR238C	Mitochondrion					
+YBR239C	Nucleus					
+YBR240C	Nucleus					
+YBR241C	Vacuole					
+YBR242W	Nucleus					
+YBR243C	Endoplasmicreticulum	 Nucleus				
+YBR244W	Nucleus	 Mitochondrion				
+YBR245C	Nucleus					
+YBR246W	Endosome					
+YBR247C	Nucleus					
+YBR248C						
+YBR249C	Nucleus					
+YBR250W						
+YBR251W	Mitochondrion					
+YBR252W	Nucleus					
+YBR253W	Nucleus					
+YBR254C	Golgiapparatus	 Endoplasmicreticulum				
+YBR255W						
+YBR257W	Nucleus					
+YBR258C	Nucleus					
+YBR260C	Cytoskeleton					
+YBR261C	Cytosol					
+YBR262C	Mitochondrion					
+YBR263W	Mitochondrion					
+YBR264C	Plasmamembrane					
+YBR265W	Nucleus	 Mitochondrion	 Endoplasmicreticulum			
+YBR266C						
+YBR267W						
+YBR269C	Mitochondrion					
+YBR270C						
+YBR271W						
+YBR272C	Cytosol	 Nucleus				
+YBR273C	Endoplasmicreticulum	 Nucleus				
+YBR274W	Nucleus					
+YBR275C	Nucleus					
+YBR276C	Nucleus	 Cytosol				
+YBR277C						
+YBR278W	Nucleus					
+YBR279W	Nucleus					
+YBR280C						
+YBR281C	Nucleus					
+YBR282W	Mitochondrion					
+YBR283C	Nucleus	 Endoplasmicreticulum				
+YBR284W						
+YBR285W						
+YBR286W	Vacuole					
+YBR287W	Endoplasmicreticulum					
+YBR288C	Golgiapparatus					
+YBR289W	Cytosol	 Nucleus				
+YBR290W	Endoplasmicreticulum	 Vacuole				
+YBR291C	Mitochondrion					
+YBR293W	Vacuole					
+YBR295W	Plasmamembrane					
+YBR296C	Plasmamembrane					
+YBR298C	Plasmamembrane	 Vacuole				
+YBR299W	Plasmamembrane					
+YBR300C						
+YBR301W	Extracellular space					
+YBR302C	Vacuole					
+YCL004W	Mitochondrion					
+YCL005W	Mitochondrion					
+YCL007C						
+YCL008C	Endosome	 Plasmamembrane				
+YCL009C	Mitochondrion					
+YCL010C	Nucleus					
+YCL011C	Nucleus	 Cytosol				
+YCL014W	Cytoskeleton					
+YCL016C						
+YCL017C	Mitochondrion	 Nucleus				
+YCL018W	Cytosol					
+YCL019W	Nucleus					
+YCL020W	Nucleus					
+YCL023C						
+YCL024W	Cytoskeleton	 Plasmamembrane				
+YCL025C	Plasmamembrane					
+YCL026C-A	Nucleus					
+YCL027W	Plasmamembrane					
+YCL028W	Nucleus	 Cytosol				
+YCL029C	Nucleus	 Cytoskeleton				
+YCL030C						
+YCL031C	Nucleus					
+YCL032W						
+YCL033C	Mitochondrion					
+YCL034W	Cytoskeleton					
+YCL035C	Nucleus					
+YCL036W						
+YCL037C						
+YCL038C	Vacuole					
+YCL039W	Nucleus					
+YCL040W	Cytosol	 Plasmamembrane				
+YCL042W						
+YCL043C	Endoplasmicreticulum					
+YCL044C	Mitochondrion					
+YCL045C	Nucleus	 Endoplasmicreticulum				
+YCL046W						
+YCL048W	Plasmamembrane					
+YCL049C						
+YCL050C	Nucleus					
+YCL051W						
+YCL052C	Endoplasmicreticulum	 Nucleus				
+YCL054W	Nucleus					
+YCL055W	Nucleus					
+YCL056C	Peroxisome					
+YCL057W	Vacuole	 Golgiapparatus	 Mitochondrion			
+YCL058C	Extracellular space	 Plasmamembrane				
+YCL059C	Nucleus					
+YCL061C	Nucleus					
+YCL063W	Vacuole					
+YCL064C	Mitochondrion					
+YCL065W						
+YCL069W	Vacuole					
+YCL073C	Plasmamembrane	 Vacuole				
+YCL076W						
+YCR001W						
+YCR002C	Cytoskeleton					
+YCR003W	Mitochondrion					
+YCR004C	Mitochondrion	 Plasmamembrane				
+YCR005C	Peroxisome	 Mitochondrion				
+YCR007C						
+YCR008W	Mitochondrion					
+YCR009C	Cytoskeleton					
+YCR010C	Mitochondrion	 Vacuole	 Plasmamembrane			
+YCR011C	Nucleus	 Vacuole	 Endoplasmicreticulum			
+YCR012W	Mitochondrion	 Plasmamembrane				
+YCR014C	Nucleus					
+YCR015C						
+YCR016W	Nucleus					
+YCR020C-A						
+YCR021C	Plasmamembrane					
+YCR022C						
+YCR023C	Vacuole					
+YCR024C	Mitochondrion					
+YCR024C-A	Plasmamembrane					
+YCR027C	Plasmamembrane					
+YCR028C	Vacuole	 Plasmamembrane				
+YCR028C-A	Mitochondrion					
+YCR030C						
+YCR033W	Nucleus	 Cytosol				
+YCR034W	Nucleus	 Endoplasmicreticulum				
+YCR035C	Nucleus					
+YCR036W	Nucleus					
+YCR037C	Plasmamembrane					
+YCR038C						
+YCR039C	Nucleus					
+YCR040W	Nucleus					
+YCR041W						
+YCR042C	Nucleus					
+YCR044C	Vacuole	 Endoplasmicreticulum	 Nucleus			
+YCR045C	Nucleus					
+YCR046C	Mitochondrion					
+YCR047C	Nucleus					
+YCR048W	Nucleus	 Endoplasmicreticulum				
+YCR050C						
+YCR052W	Nucleus					
+YCR053W	Nucleus					
+YCR054C	Nucleus					
+YCR057C	Nucleus					
+YCR059C	Nucleus					
+YCR060W	Nucleus					
+YCR061W						
+YCR063W	Nucleus					
+YCR065W	Nucleus					
+YCR066W	Nucleus					
+YCR067C	Endoplasmicreticulum	 Golgiapparatus	 Nucleus			
+YCR068W	Nucleus	 Golgiapparatus	 Endosome	 Vacuole	 Endoplasmicreticulum	
+YCR071C	Mitochondrion					
+YCR072C	Nucleus					
+YCR073C						
+YCR075C	Endosome	 Vacuole				
+YCR076C						
+YCR077C	Cytosol	 Nucleus				
+YCR079W	Mitochondrion					
+YCR081W	Nucleus					
+YCR082W	Nucleus					
+YCR084C	Nucleus					
+YCR086W	Nucleus					
+YCR087C-A	Nucleus					
+YCR087W						
+YCR088W	Cytoskeleton					
+YCR091W						
+YCR092C	Nucleus					
+YCR093W	Nucleus					
+YCR094W	Golgiapparatus	 Endosome				
+YCR095C						
+YCR096C	Nucleus					
+YCR097W	Nucleus					
+YCR098C	Plasmamembrane					
+YCR099C						
+YCR100C						
+YCR101C						
+YCR105W						
+YCR106W	Nucleus					
+YCR107W						
+YDL001W						
+YDL002C	Nucleus					
+YDL003W	Nucleus	 Mitochondrion				
+YDL004W	Mitochondrion					
+YDL005C	Nucleus	 Cytosol				
+YDL006W	Nucleus					
+YDL007W	Nucleus					
+YDL008W	Nucleus					
+YDL011C						
+YDL012C	Plasmamembrane					
+YDL013W	Nucleus					
+YDL014W	Nucleus					
+YDL015C	Endoplasmicreticulum	 Nucleus	 Mitochondrion			
+YDL016C						
+YDL017W	Nucleus					
+YDL019C	Plasmamembrane	 Endoplasmicreticulum				
+YDL020C	Nucleus					
+YDL022W	Peroxisome	 Cytosol	 Nucleus			
+YDL023C						
+YDL024C						
+YDL025C						
+YDL026W						
+YDL027C	Mitochondrion					
+YDL028C	Nucleus	 Cytoskeleton				
+YDL029W	Cytoskeleton	 Mitochondrion				
+YDL030W	Nucleus					
+YDL031W	Nucleus					
+YDL035C	Plasmamembrane					
+YDL036C	Nucleus	 Mitochondrion				
+YDL037C						
+YDL040C	Mitochondrion					
+YDL041W						
+YDL042C	Nucleus					
+YDL043C	Nucleus					
+YDL044C	Mitochondrion					
+YDL045C						
+YDL045W-A	Mitochondrion					
+YDL046W	Vacuole					
+YDL047W	Nucleus					
+YDL049C	Extracellular space					
+YDL050C						
+YDL051W	Nucleus					
+YDL052C						
+YDL053C	Nucleus					
+YDL054C	Vacuole					
+YDL055C						
+YDL056W	Nucleus					
+YDL058W	Endoplasmicreticulum	 Cytoskeleton	 Golgiapparatus	 Nucleus		
+YDL059C	Nucleus					
+YDL060W	Nucleus					
+YDL061C	Cytosol					
+YDL062W						
+YDL063C	Nucleus					
+YDL064W	Nucleus					
+YDL065C	Nucleus	 Endoplasmicreticulum	 Cytosol	 Peroxisome		
+YDL066W	Mitochondrion					
+YDL067C	Mitochondrion					
+YDL069C	Mitochondrion					
+YDL070W	Nucleus					
+YDL071C						
+YDL072C	Nucleus	 Endoplasmicreticulum				
+YDL073W						
+YDL074C	Nucleus					
+YDL075W	Cytosol					
+YDL076C	Nucleus					
+YDL077C	Vacuole					
+YDL078C	Peroxisome					
+YDL079C						
+YDL080C	Nucleus					
+YDL081C	Cytosol					
+YDL082W	Cytosol					
+YDL084W	Nucleus					
+YDL085W	Mitochondrion					
+YDL086W	Mitochondrion					
+YDL087C	Cytosol	 Nucleus				
+YDL088C	Nucleus					
+YDL089W	Nucleus					
+YDL090C						
+YDL091C						
+YDL092W	Endoplasmicreticulum	 Nucleus				
+YDL093W	Endoplasmicreticulum	 Nucleus				
+YDL094C						
+YDL095W	Endoplasmicreticulum	 Nucleus				
+YDL096C						
+YDL097C	Cytosol					
+YDL098C	Nucleus					
+YDL099W	Golgiapparatus					
+YDL100C	Endoplasmicreticulum	 Golgiapparatus				
+YDL101C	Nucleus					
+YDL102W	Nucleus					
+YDL103C	Nucleus					
+YDL104C	Mitochondrion					
+YDL105W	Nucleus					
+YDL106C	Nucleus	 Cytosol				
+YDL108W	Nucleus	 Cytosol				
+YDL110C	Nucleus					
+YDL111C	Nucleus					
+YDL112W						
+YDL113C	Endosome					
+YDL114W						
+YDL115C	Nucleus					
+YDL116W	Nucleus					
+YDL117W	Cytoskeleton	 Nucleus				
+YDL118W						
+YDL119C	Mitochondrion					
+YDL121C	Endoplasmicreticulum	 Nucleus				
+YDL123W	Vacuole					
+YDL124W	Plasmamembrane	 Nucleus				
+YDL125C	Nucleus					
+YDL126C	Mitochondrion	 Nucleus	 Endoplasmicreticulum	 Cytosol		
+YDL127W	Nucleus					
+YDL128W	Vacuole					
+YDL129W	Nucleus					
+YDL130W	Cytosol					
+YDL131W	Nucleus	 Mitochondrion				
+YDL132W	Nucleus					
+YDL133W						
+YDL134C	Nucleus					
+YDL135C	Cytosol	 Plasmamembrane				
+YDL137W	Golgiapparatus					
+YDL138W	Plasmamembrane					
+YDL139C	Nucleus					
+YDL140C	Nucleus	 Mitochondrion				
+YDL143W	Cytosol					
+YDL144C	Nucleus					
+YDL145C	Golgiapparatus					
+YDL146W						
+YDL147W	Cytosol	 Nucleus				
+YDL148C	Nucleus	 Mitochondrion				
+YDL149W	Endoplasmicreticulum	 Mitochondrion	 Golgiapparatus	 Nucleus		
+YDL150W	Nucleus					
+YDL153C	Nucleus					
+YDL154W	Nucleus					
+YDL155W	Nucleus					
+YDL156W	Nucleus					
+YDL157C	Mitochondrion					
+YDL158C						
+YDL159W						
+YDL159W-A						
+YDL160C						
+YDL161W	Cytoskeleton					
+YDL162C						
+YDL164C	Nucleus	 Mitochondrion				
+YDL165W	Nucleus					
+YDL166C	Nucleus					
+YDL167C						
+YDL168W	Mitochondrion					
+YDL171C	Mitochondrion					
+YDL172C						
+YDL173W						
+YDL175C	Nucleus					
+YDL176W						
+YDL178W	Mitochondrion					
+YDL179W						
+YDL180W	Vacuole					
+YDL181W	Mitochondrion					
+YDL183C	Mitochondrion					
+YDL185W	Vacuole					
+YDL186W						
+YDL188C	Nucleus					
+YDL189W						
+YDL190C	Nucleus					
+YDL191W	Cytosol					
+YDL192W	Golgiapparatus					
+YDL193W	Endoplasmicreticulum	 Nucleus				
+YDL195W	Endoplasmicreticulum	 Golgiapparatus	 Nucleus			
+YDL196W						
+YDL198C	Mitochondrion					
+YDL199C						
+YDL200C	Nucleus					
+YDL201W	Nucleus					
+YDL202W	Mitochondrion					
+YDL203C	Mitochondrion					
+YDL204W	Endoplasmicreticulum	 Nucleus				
+YDL206W						
+YDL207W	Mitochondrion	 Nucleus				
+YDL208W	Nucleus					
+YDL209C	Nucleus					
+YDL210W	Vacuole					
+YDL211C	Vacuole					
+YDL212W	Nucleus	 Endoplasmicreticulum				
+YDL213C	Nucleus					
+YDL214C						
+YDL215C	Mitochondrion					
+YDL216C	Nucleus					
+YDL217C	Mitochondrion					
+YDL218W						
+YDL219W						
+YDL220C	Nucleus					
+YDL221W						
+YDL223C	Plasmamembrane					
+YDL224C						
+YDL225W	Cytoskeleton					
+YDL226C	Endoplasmicreticulum	 Cytoskeleton	 Endosome	 Mitochondrion	 Golgiapparatus	 Nucleus
+YDL229W	Plasmamembrane					
+YDL230W	Mitochondrion					
+YDL231C						
+YDL232W	Nucleus	 Endoplasmicreticulum				
+YDL233W	Nucleus					
+YDL235C	Nucleus					
+YDL236W	Nucleus					
+YDL237W						
+YDL238C						
+YDL239C	Cytoskeleton					
+YDL240W	Mitochondrion					
+YDL241W						
+YDL243C						
+YDL245C	Plasmamembrane					
+YDL246C						
+YDL248W	Mitochondrion					
+YDR001C						
+YDR002W	Nucleus					
+YDR003W	Vacuole					
+YDR004W	Nucleus					
+YDR005C	Nucleus					
+YDR006C	Nucleus					
+YDR007W						
+YDR009W	Nucleus					
+YDR010C						
+YDR012W	Cytosol					
+YDR013W	Nucleus					
+YDR016C	Nucleus	 Cytoskeleton				
+YDR017C						
+YDR018C	Nucleus					
+YDR020C	Nucleus					
+YDR021W	Nucleus					
+YDR022C	Cytoskeleton					
+YDR023W						
+YDR024W						
+YDR026C	Nucleus					
+YDR027C	Endosome	 Golgiapparatus	 Mitochondrion			
+YDR028C	Nucleus					
+YDR030C	Nucleus					
+YDR031W	Nucleus	 Mitochondrion				
+YDR032C	Plasmamembrane	 Extracellularspace	 Mitochondrion			
+YDR034C	Nucleus					
+YDR036C	Mitochondrion					
+YDR037W						
+YDR038C	Plasmamembrane					
+YDR039C	Mitochondrion	 Plasmamembrane				
+YDR040C	Plasmamembrane					
+YDR041W	Mitochondrion					
+YDR042C						
+YDR043C	Nucleus					
+YDR044W	Cytosol					
+YDR045C	Nucleus					
+YDR046C	Plasmamembrane	 Mitochondrion				
+YDR049W	Endoplasmicreticulum	 Cytosol	 Mitochondrion	 Nucleus		
+YDR050C	Mitochondrion	 Plasmamembrane				
+YDR051C	Nucleus					
+YDR052C	Nucleus					
+YDR054C	Nucleus					
+YDR055W	Plasmamembrane	 Extracellularspace				
+YDR056C	Endoplasmicreticulum					
+YDR060W	Nucleus					
+YDR061W	Mitochondrion					
+YDR062W	Nucleus	 Endoplasmicreticulum				
+YDR063W	Nucleus	 Cytoskeleton				
+YDR066C	Nucleus					
+YDR067C						
+YDR068W						
+YDR069C	Mitochondrion	 Endosome				
+YDR070C	Mitochondrion					
+YDR071C						
+YDR072C						
+YDR073W	Cytosol	 Nucleus				
+YDR074W	Mitochondrion					
+YDR075W	Nucleus					
+YDR076W	Nucleus					
+YDR077W	Mitochondrion	 Extracellularspace				
+YDR078C	Nucleus					
+YDR079C-A	Cytosol	 Nucleus				
+YDR079W	Mitochondrion					
+YDR080W	Vacuole	 Endosome				
+YDR081C	Nucleus					
+YDR082W	Nucleus					
+YDR084C	Golgiapparatus					
+YDR085C						
+YDR086C	Nucleus	 Endoplasmicreticulum				
+YDR087C	Nucleus					
+YDR088C	Nucleus					
+YDR091C	Nucleus	 Cytosol				
+YDR092W	Nucleus					
+YDR093W	Plasmamembrane					
+YDR095C						
+YDR096W	Nucleus	 Mitochondrion	 Cytosol			
+YDR097C	Nucleus					
+YDR098C	Nucleus	 Cytosol				
+YDR099W	Nucleus	 Plasmamembrane				
+YDR100W	Golgiapparatus					
+YDR101C	Nucleus					
+YDR102C						
+YDR103W	Plasmamembrane	 Nucleus				
+YDR104C						
+YDR105C	Vacuole					
+YDR106W	Cytoskeleton					
+YDR107C	Vacuole					
+YDR108W	Golgiapparatus					
+YDR110W	Nucleus					
+YDR111C	Nucleus					
+YDR113C	Cytoskeleton	 Nucleus				
+YDR115W	Nucleus	 Mitochondrion				
+YDR116C	Mitochondrion					
+YDR118W	Nucleus					
+YDR119W	Vacuole					
+YDR120C	Nucleus	 Mitochondrion				
+YDR121W	Nucleus					
+YDR122W	Plasmamembrane					
+YDR123C	Nucleus					
+YDR126W	Nucleus	 Cytoskeleton	 Endoplasmicreticulum			
+YDR127W						
+YDR128W	Vacuole					
+YDR129C	Cytoskeleton	 Plasmamembrane				
+YDR130C	Cytoskeleton	 Nucleus				
+YDR131C	Vacuole					
+YDR132C	Mitochondrion	 Nucleus				
+YDR133C						
+YDR135C	Vacuole					
+YDR136C						
+YDR137W	Golgiapparatus					
+YDR138W	Nucleus					
+YDR139C						
+YDR140W	Nucleus					
+YDR141C	Endosome	 Mitochondrion	 Golgiapparatus			
+YDR142C	Peroxisome	 Cytosol				
+YDR143C	Nucleus					
+YDR144C	Plasmamembrane					
+YDR145W	Nucleus					
+YDR146C	Nucleus					
+YDR148C	Mitochondrion					
+YDR150W	Mitochondrion	 Endoplasmicreticulum				
+YDR151C	Nucleus					
+YDR152W						
+YDR155C	Mitochondrion	 Nucleus				
+YDR156W	Nucleus					
+YDR158W	Nucleus	 Plasmamembrane				
+YDR159W	Nucleus					
+YDR160W	Plasmamembrane					
+YDR162C	Nucleus					
+YDR164C	Plasmamembrane					
+YDR165W	Nucleus	 Cytosol				
+YDR166C						
+YDR167W	Nucleus					
+YDR168W						
+YDR169C	Nucleus					
+YDR170C	Cytosol	 Endosome	 Golgiapparatus			
+YDR170W-A	Nucleus					
+YDR171W	Cytoskeleton					
+YDR172W						
+YDR173C	Nucleus					
+YDR174W	Nucleus	 Cytosol				
+YDR175C	Mitochondrion					
+YDR176W	Nucleus					
+YDR177W						
+YDR178W	Mitochondrion					
+YDR179C	Nucleus					
+YDR180W	Nucleus	 Cytosol				
+YDR181C	Nucleus					
+YDR183W						
+YDR184C	Nucleus					
+YDR186C						
+YDR188W	Cytosol					
+YDR189W	Golgiapparatus	 Endoplasmicreticulum				
+YDR190C	Nucleus					
+YDR192C	Nucleus					
+YDR194C	Mitochondrion					
+YDR195W	Nucleus	 Cytosol				
+YDR196C	Endoplasmicreticulum	 Mitochondrion	 Nucleus			
+YDR198C						
+YDR200C	Endoplasmicreticulum	 Nucleus	 Golgiapparatus			
+YDR201W	Nucleus	 Cytoskeleton				
+YDR202C	Endosome					
+YDR205W	Nucleus	 Endoplasmicreticulum				
+YDR206W	Nucleus					
+YDR207C	Nucleus					
+YDR208W	Plasmamembrane	 Nucleus				
+YDR211W						
+YDR212W	Cytosol	 Plasmamembrane				
+YDR213W	Nucleus					
+YDR214W						
+YDR215C						
+YDR216W	Nucleus					
+YDR217C	Nucleus					
+YDR218C	Cytoskeleton					
+YDR219C	Mitochondrion					
+YDR221W	Endoplasmicreticulum					
+YDR223W	Nucleus					
+YDR224C	Nucleus					
+YDR225W	Nucleus					
+YDR226W	Cytosol	 Mitochondrion				
+YDR227W	Nucleus					
+YDR228C	Cytosol	 Nucleus				
+YDR229W	Vacuole					
+YDR231C	Mitochondrion					
+YDR233C	Golgiapparatus	 Mitochondrion	 Nucleus	 Endoplasmicreticulum		
+YDR235W	Nucleus					
+YDR236C	Mitochondrion	 Endoplasmicreticulum				
+YDR237W	Mitochondrion					
+YDR238C	Golgiapparatus					
+YDR239C						
+YDR240C	Nucleus					
+YDR242W						
+YDR243C	Nucleus					
+YDR244W	Cytosol	 Peroxisome				
+YDR245W	Endoplasmicreticulum	 Golgiapparatus	 Nucleus			
+YDR246W	Golgiapparatus	 Endoplasmicreticulum				
+YDR247W						
+YDR249C						
+YDR250C						
+YDR251W						
+YDR252W	Nucleus					
+YDR253C	Nucleus					
+YDR254W	Nucleus					
+YDR255C	Cytosol					
+YDR256C	Peroxisome	 Mitochondrion				
+YDR259C	Nucleus					
+YDR260C	Nucleus					
+YDR261W-A	Nucleus					
+YDR261W-B	Nucleus					
+YDR262W	Vacuole					
+YDR263C	Nucleus	 Mitochondrion				
+YDR264C	Golgiapparatus	 Endosome				
+YDR265W	Peroxisome					
+YDR266C						
+YDR267C	Nucleus	 Cytosol				
+YDR268W	Mitochondrion					
+YDR269C						
+YDR270W	Golgiapparatus					
+YDR271C						
+YDR273W						
+YDR274C						
+YDR275W						
+YDR276C	Plasmamembrane					
+YDR277C						
+YDR279W	Nucleus					
+YDR280W	Nucleus					
+YDR281C	Vacuole					
+YDR283C	Cytosol					
+YDR284C	Vacuole					
+YDR285W	Nucleus					
+YDR286C						
+YDR287W						
+YDR288W	Nucleus					
+YDR289C	Nucleus					
+YDR290W						
+YDR291W	Nucleus					
+YDR292C	Endoplasmicreticulum	 Nucleus				
+YDR293C	Nucleus					
+YDR295C	Cytosol	 Nucleus				
+YDR296W	Nucleus	 Mitochondrion				
+YDR297W	Nucleus	 Endoplasmicreticulum				
+YDR298C	Mitochondrion					
+YDR299W	Nucleus					
+YDR300C						
+YDR301W	Nucleus	 Mitochondrion				
+YDR303C	Nucleus					
+YDR304C	Endoplasmicreticulum					
+YDR305C	Nucleus	 Mitochondrion				
+YDR306C						
+YDR307W	Nucleus	 Endoplasmicreticulum				
+YDR308C	Nucleus					
+YDR309C	Plasmamembrane	 Cytoskeleton				
+YDR310C	Nucleus					
+YDR311W	Nucleus	 Cytosol				
+YDR312W	Nucleus					
+YDR313C	Vacuole	 Endosome				
+YDR314C	Nucleus					
+YDR315C	Nucleus					
+YDR316W	Mitochondrion					
+YDR317W						
+YDR318W	Nucleus					
+YDR319C						
+YDR320C	Nucleus	 Endoplasmicreticulum				
+YDR321W						
+YDR322C-A	Mitochondrion					
+YDR322W	Mitochondrion					
+YDR323C	Nucleus	 Endosome	 Vacuole			
+YDR324C	Nucleus					
+YDR326C	Mitochondrion					
+YDR327W						
+YDR328C	Nucleus					
+YDR329C	Endoplasmicreticulum	 Peroxisome				
+YDR330W	Nucleus					
+YDR331W	Nucleus	 Endoplasmicreticulum				
+YDR332W	Mitochondrion					
+YDR333C						
+YDR334W	Nucleus	 Cytosol				
+YDR335W	Nucleus					
+YDR337W	Mitochondrion					
+YDR339C	Nucleus					
+YDR340W						
+YDR341C	Mitochondrion					
+YDR342C	Plasmamembrane	 Mitochondrion				
+YDR343C	Plasmamembrane	 Mitochondrion				
+YDR344C						
+YDR345C	Plasmamembrane					
+YDR346C	Nucleus					
+YDR347W	Mitochondrion					
+YDR348C	Plasmamembrane					
+YDR349C	Nucleus	 Endoplasmicreticulum				
+YDR350C	Mitochondrion					
+YDR351W	Golgiapparatus					
+YDR353W	Cytosol	 Mitochondrion				
+YDR356W	Nucleus	 Cytoskeleton				
+YDR357C	Cytosol					
+YDR359C	Nucleus					
+YDR361C	Nucleus					
+YDR362C	Nucleus					
+YDR363W	Nucleus					
+YDR363W-A	Nucleus	 Cytosol				
+YDR364C	Nucleus					
+YDR365C	Nucleus					
+YDR366C						
+YDR367W	Golgiapparatus					
+YDR368W	Nucleus					
+YDR369C	Nucleus					
+YDR370C						
+YDR371W	Extracellular space					
+YDR372C	Golgiapparatus	 Nucleus	 Cytosol			
+YDR373W	Plasmamembrane	 Golgiapparatus				
+YDR374C						
+YDR376W	Mitochondrion					
+YDR377W	Mitochondrion					
+YDR378C	Nucleus					
+YDR379W	Cytoskeleton					
+YDR380W						
+YDR381W	Nucleus					
+YDR382W	Cytosol					
+YDR383C	Nucleus					
+YDR384C	Mitochondrion	 Plasmamembrane				
+YDR386W	Nucleus					
+YDR387C						
+YDR388W	Cytoskeleton					
+YDR389W	Cytoskeleton					
+YDR390C	Nucleus					
+YDR392W	Cytosol	 Nucleus				
+YDR394W	Nucleus					
+YDR395W	Nucleus					
+YDR397C	Nucleus					
+YDR398W	Nucleus					
+YDR399W	Nucleus					
+YDR400W	Nucleus					
+YDR403W						
+YDR404C	Nucleus					
+YDR405W	Mitochondrion					
+YDR406W						
+YDR407C	Golgiapparatus	 Endosome				
+YDR408C	Nucleus					
+YDR409W	Nucleus	 Cytoskeleton	 Cytosol			
+YDR410C	Nucleus	 Endoplasmicreticulum				
+YDR412W	Nucleus					
+YDR413C						
+YDR414C	Nucleus	 Endoplasmicreticulum				
+YDR415C						
+YDR416W	Nucleus	 Cytosol				
+YDR419W	Mitochondrion	 Nucleus				
+YDR421W	Nucleus					
+YDR422C	Vacuole					
+YDR423C	Nucleus					
+YDR424C	Cytoskeleton					
+YDR425W	Endosome					
+YDR427W	Cytosol	 Nucleus				
+YDR428C						
+YDR429C						
+YDR430C	Mitochondrion					
+YDR431W						
+YDR432W	Nucleus					
+YDR433W						
+YDR435C						
+YDR436W						
+YDR438W	Mitochondrion					
+YDR439W	Nucleus					
+YDR440W	Nucleus					
+YDR441C						
+YDR442W						
+YDR443C	Nucleus					
+YDR444W						
+YDR445C						
+YDR446W	Nucleus					
+YDR448W	Nucleus					
+YDR449C	Nucleus					
+YDR450W	Mitochondrion	 Cytosol				
+YDR452W	Nucleus	 Vacuole				
+YDR453C						
+YDR454C	Nucleus					
+YDR455C						
+YDR456W	Golgiapparatus	 Endosome	 Vacuole			
+YDR457W	Nucleus					
+YDR459C	Plasmamembrane					
+YDR460W	Nucleus					
+YDR461W	Plasmamembrane	 Extracellularspace				
+YDR462W	Mitochondrion					
+YDR463W	Plasmamembrane	 Nucleus				
+YDR464W	Cytosol	 Nucleus				
+YDR465C	Nucleus					
+YDR466W						
+YDR468C	Golgiapparatus	 Endosome				
+YDR469W	Nucleus					
+YDR472W	Golgiapparatus	 Endoplasmicreticulum				
+YDR473C	Nucleus					
+YDR475C						
+YDR477W	Vacuole	 Mitochondrion	 Nucleus			
+YDR478W	Nucleus					
+YDR479C	Peroxisome					
+YDR480W	Nucleus					
+YDR482C	Nucleus					
+YDR483W	Golgiapparatus					
+YDR484W	Cytoskeleton	 Endosome	 Golgiapparatus			
+YDR485C	Nucleus					
+YDR487C	Cytosol	 Mitochondrion				
+YDR488C	Cytoskeleton					
+YDR489W	Nucleus					
+YDR490C	Cytosol					
+YDR492W	Nucleus	 Endoplasmicreticulum				
+YDR496C	Nucleus					
+YDR497C	Vacuole	 Plasmamembrane				
+YDR498C	Endoplasmicreticulum	 Nucleus				
+YDR499W	Nucleus					
+YDR500C	Cytosol					
+YDR501W	Nucleus					
+YDR502C						
+YDR503C	Golgiapparatus					
+YDR504C						
+YDR505C	Mitochondrion					
+YDR506C						
+YDR507C						
+YDR508C	Mitochondrion	 Plasmamembrane				
+YDR509W						
+YDR510W	Nucleus	 Cytoskeleton				
+YDR511W	Mitochondrion					
+YDR512C						
+YDR513W	Mitochondrion	 Cytosol				
+YDR514C	Mitochondrion	 Nucleus				
+YDR515W						
+YDR516C						
+YDR517W	Golgiapparatus					
+YDR520C	Nucleus					
+YDR522C	Plasmamembrane					
+YDR523C	Nucleus					
+YDR524C	Endosome	 Golgiapparatus				
+YDR526C						
+YDR527W						
+YDR528W						
+YDR529C	Mitochondrion					
+YDR530C	Nucleus					
+YDR531W	Nucleus					
+YDR532C	Cytoskeleton	 Nucleus				
+YDR533C						
+YDR534C	Extracellular space					
+YDR536W	Plasmamembrane					
+YDR538W	Mitochondrion					
+YDR541C						
+YDR542W						
+YDR545W	Nucleus					
+YEL002C	Endoplasmicreticulum	 Nucleus				
+YEL003W	Cytosol					
+YEL004W	Nucleus	 Endoplasmicreticulum				
+YEL005C	Vacuole	 Cytosol				
+YEL006W	Mitochondrion					
+YEL008W						
+YEL009C	Nucleus					
+YEL011W						
+YEL012W						
+YEL013W	Vacuole	 Nucleus				
+YEL015W	Nucleus					
+YEL016C						
+YEL017C-A	Plasmamembrane					
+YEL017W	Nucleus					
+YEL018W	Cytosol	 Nucleus				
+YEL019C	Nucleus					
+YEL020C						
+YEL020W-A	Mitochondrion					
+YEL021W	Cytosol					
+YEL022W	Golgiapparatus	 Cytosol				
+YEL023C						
+YEL024W	Mitochondrion					
+YEL026W	Nucleus					
+YEL027W	Vacuole					
+YEL030W	Mitochondrion					
+YEL031W	Endoplasmicreticulum	 Mitochondrion	 Golgiapparatus	 Nucleus		
+YEL032W	Nucleus					
+YEL034W	Mitochondrion	 Cytosol				
+YEL036C	Endoplasmicreticulum	 Nucleus	 Golgiapparatus			
+YEL037C	Nucleus	 Mitochondrion				
+YEL038W	Nucleus					
+YEL039C	Mitochondrion					
+YEL041W						
+YEL042W	Golgiapparatus					
+YEL043W	Endoplasmicreticulum					
+YEL046C	Cytosol					
+YEL047C	Plasmamembrane	 Cytosol	 Mitochondrion			
+YEL048C	Golgiapparatus					
+YEL049W						
+YEL050C	Mitochondrion					
+YEL051W	Vacuole					
+YEL053C						
+YEL054C	Cytosol					
+YEL055C	Nucleus					
+YEL056W	Nucleus					
+YEL057C						
+YEL058W	Cytosol	 Nucleus				
+YEL059W						
+YEL060C	Vacuole					
+YEL061C	Cytoskeleton	 Nucleus	 Mitochondrion			
+YEL062W	Vacuole					
+YEL063C	Endosome	 Plasmamembrane	 Mitochondrion			
+YEL064C	Vacuole	 Endoplasmicreticulum				
+YEL065W	Endosome					
+YEL066W	Nucleus					
+YEL068C						
+YEL069C	Plasmamembrane					
+YEL070W						
+YEL071W						
+YEL072W						
+YEL074W						
+YEL075C						
+YEL077C						
+YER001W	Golgiapparatus					
+YER002W	Nucleus					
+YER003C	Nucleus					
+YER004W	Mitochondrion	 Endoplasmicreticulum				
+YER005W	Golgiapparatus					
+YER006W	Nucleus					
+YER007C-A	Cytosol					
+YER007W	Cytoskeleton					
+YER008C						
+YER009W	Nucleus					
+YER010C						
+YER011W	Extracellular space					
+YER012W	Endoplasmicreticulum	 Cytosol	 Nucleus			
+YER013W	Nucleus					
+YER014W	Mitochondrion					
+YER015W	Mitochondrion	 Peroxisome				
+YER016W	Cytoskeleton					
+YER017C	Mitochondrion					
+YER018C	Nucleus					
+YER019C-A	Nucleus	 Endoplasmicreticulum				
+YER019W	Endoplasmicreticulum	 Mitochondrion				
+YER020W	Mitochondrion	 Plasmamembrane				
+YER021W						
+YER022W	Nucleus					
+YER023W						
+YER025W						
+YER026C	Mitochondrion					
+YER027C	Nucleus					
+YER028C	Nucleus					
+YER029C	Nucleus					
+YER030W	Nucleus					
+YER031C	Endosome	 Golgiapparatus	 Mitochondrion			
+YER032W						
+YER033C	Mitochondrion					
+YER035W	Nucleus					
+YER036C	Nucleus					
+YER037W	Nucleus					
+YER038C	Nucleus					
+YER040W	Nucleus	 Cytosol				
+YER041W	Nucleus					
+YER043C						
+YER044C	Endoplasmicreticulum	 Nucleus				
+YER045C	Nucleus					
+YER047C						
+YER048C	Nucleus					
+YER049W	Nucleus					
+YER051W	Nucleus					
+YER052C						
+YER053C	Mitochondrion					
+YER054C						
+YER055C						
+YER056C	Vacuole	 Plasmamembrane				
+YER057C	Mitochondrion	 Nucleus	 Cytosol			
+YER058W	Mitochondrion					
+YER059W	Nucleus					
+YER060W-A	Plasmamembrane					
+YER061C	Mitochondrion					
+YER062C	Nucleus					
+YER063W	Nucleus					
+YER064C	Nucleus					
+YER065C						
+YER066C-A						
+YER066W						
+YER067W	Nucleus	 Plasmamembrane				
+YER068W	Nucleus					
+YER069W	Mitochondrion					
+YER070W	Nucleus					
+YER071C						
+YER073W	Mitochondrion					
+YER075C	Nucleus					
+YER076C	Mitochondrion					
+YER077C	Mitochondrion					
+YER078C	Mitochondrion	 Nucleus				
+YER079W	Nucleus					
+YER081W						
+YER082C	Nucleus					
+YER083C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YER084W	Nucleus					
+YER086W	Mitochondrion					
+YER087C-B	Nucleus	 Endoplasmicreticulum				
+YER087W	Mitochondrion					
+YER088C	Nucleus					
+YER089C	Nucleus					
+YER090W						
+YER091C	Plasmamembrane					
+YER092W	Nucleus					
+YER093C	Plasmamembrane	 Vacuole				
+YER094C	Nucleus	 Cytosol	 Endoplasmicreticulum			
+YER095W	Nucleus					
+YER096W						
+YER098W						
+YER099C						
+YER100W	Endoplasmicreticulum	 Nucleus				
+YER101C						
+YER103W	Nucleus					
+YER104W	Nucleus					
+YER105C	Nucleus					
+YER106W	Nucleus					
+YER107C	Nucleus					
+YER109C	Nucleus					
+YER110C	Nucleus					
+YER111C	Nucleus					
+YER112W	Nucleus					
+YER113C	Golgiapparatus					
+YER114C	Cytoskeleton					
+YER115C	Mitochondrion					
+YER116C	Nucleus					
+YER117W	Cytosol	 Nucleus				
+YER118C	Plasmamembrane					
+YER119C	Vacuole					
+YER120W	Endoplasmicreticulum	 Nucleus				
+YER121W						
+YER122C	Endoplasmicreticulum	 Golgiapparatus				
+YER123W	Vacuole	 Plasmamembrane	 Nucleus			
+YER124C						
+YER125W	Golgiapparatus	 Mitochondrion	 Nucleus	 Plasmamembrane	 Endosome	 Cytoskeleton
+YER126C	Nucleus					
+YER127W	Nucleus					
+YER128W	Endosome					
+YER129W						
+YER131W	Cytosol					
+YER132C						
+YER133W	Cytoskeleton	 Nucleus				
+YER136W						
+YER137C						
+YER138C	Nucleus					
+YER139C	Nucleus					
+YER140W	Endoplasmicreticulum	 Mitochondrion	 Nucleus			
+YER142C	Nucleus					
+YER143W	Plasmamembrane					
+YER144C						
+YER145C	Plasmamembrane					
+YER146W	Nucleus					
+YER147C	Nucleus					
+YER148W	Nucleus					
+YER149C						
+YER150W	Extracellular space					
+YER151C						
+YER152C	Nucleus					
+YER153C	Mitochondrion					
+YER154W	Mitochondrion					
+YER155C	Mitochondrion	 Plasmamembrane				
+YER156C	Nucleus					
+YER157W	Golgiapparatus					
+YER158C						
+YER159C	Nucleus					
+YER159C-A	Nucleus					
+YER160C	Nucleus					
+YER161C	Cytosol	 Nucleus				
+YER162C	Nucleus	 Cytosol				
+YER163C	Nucleus					
+YER164W	Nucleus	 Mitochondrion				
+YER165W	Nucleus					
+YER166W	Plasmamembrane	 Endosome	 Mitochondrion	 Golgiapparatus		
+YER167W	Nucleus					
+YER168C	Mitochondrion	 Nucleus				
+YER169W	Nucleus					
+YER170W	Mitochondrion					
+YER171W	Nucleus					
+YER172C	Nucleus					
+YER173W	Nucleus					
+YER174C	Nucleus					
+YER175C	Cytosol					
+YER176W						
+YER177W	Plasmamembrane	 Nucleus				
+YER178W	Mitochondrion					
+YER179W	Nucleus					
+YER180C						
+YER181C						
+YER182W	Mitochondrion					
+YER183C	Mitochondrion					
+YER184C	Nucleus					
+YER186C						
+YER188W						
+YER189W						
+YFL001W	Nucleus					
+YFL002C	Nucleus					
+YFL002W-B	Nucleus					
+YFL003C	Nucleus					
+YFL004W	Endoplasmicreticulum	 Vacuole				
+YFL005W	Plasmamembrane	 Cytoskeleton	 Mitochondrion			
+YFL007W	Nucleus	 Cytosol				
+YFL008W	Nucleus					
+YFL009W	Nucleus					
+YFL010C	Nucleus	 Mitochondrion				
+YFL010W-A						
+YFL011W	Plasmamembrane	 Mitochondrion				
+YFL012W						
+YFL013C	Nucleus	 Cytosol				
+YFL014W	Cytosol	 Endosome	 Plasmamembrane	 Nucleus		
+YFL015C						
+YFL016C	Mitochondrion					
+YFL017C	Nucleus					
+YFL017W-A	Nucleus					
+YFL018C	Mitochondrion					
+YFL020C						
+YFL021W	Nucleus	 Cytosol				
+YFL022C						
+YFL023W	Cytosol					
+YFL024C	Nucleus					
+YFL025C	Endoplasmicreticulum	 Nucleus				
+YFL026W	Plasmamembrane					
+YFL027C						
+YFL028C	Nucleus					
+YFL029C						
+YFL030W	Mitochondrion					
+YFL031W	Nucleus					
+YFL033C	Nucleus					
+YFL034C-B	Nucleus					
+YFL034W						
+YFL036W	Mitochondrion					
+YFL037W	Cytoskeleton	 Nucleus				
+YFL038C	Endoplasmicreticulum	 Mitochondrion	 Golgiapparatus	 Nucleus		
+YFL039C	Nucleus	 Cytoskeleton				
+YFL040W						
+YFL041W	Plasmamembrane	 Vacuole				
+YFL042C						
+YFL044C	Nucleus					
+YFL045C	Cytosol					
+YFL047W						
+YFL048C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum	 Vacuole		
+YFL049W	Nucleus	 Cytosol				
+YFL050C	Plasmamembrane					
+YFL051C	Plasmamembrane					
+YFL052W	Nucleus					
+YFL053W						
+YFL054C						
+YFL055W	Plasmamembrane					
+YFL056C						
+YFL058W						
+YFL059W						
+YFL060C						
+YFL061W						
+YFL062W	Nucleus	 Vacuole				
+YFL063W						
+YFL065C						
+YFL066C						
+YFL067W						
+YFR001W	Nucleus					
+YFR002W	Nucleus					
+YFR003C	Nucleus					
+YFR004W	Cytosol	 Nucleus	 Mitochondrion			
+YFR006W						
+YFR007W						
+YFR008W	Endoplasmicreticulum					
+YFR009W	Cytosol					
+YFR010W						
+YFR011C	Mitochondrion					
+YFR012W						
+YFR013W	Nucleus					
+YFR014C						
+YFR015C	Mitochondrion					
+YFR016C						
+YFR017C						
+YFR018C						
+YFR019W	Vacuole	 Endosome	 Mitochondrion			
+YFR021W	Cytosol	 Vacuole	 Endosome			
+YFR022W						
+YFR024C-A	Mitochondrion					
+YFR026C						
+YFR027W	Nucleus					
+YFR028C	Cytoskeleton	 Nucleus				
+YFR029W	Plasmamembrane					
+YFR030W						
+YFR031C	Mitochondrion	 Nucleus				
+YFR032C						
+YFR033C	Mitochondrion					
+YFR034C	Nucleus					
+YFR036W	Nucleus	 Cytosol				
+YFR037C	Nucleus					
+YFR038W	Nucleus					
+YFR039C						
+YFR040W						
+YFR042W	Endoplasmicreticulum	 Nucleus				
+YFR043C						
+YFR044C	Mitochondrion					
+YFR045W	Mitochondrion					
+YFR046C	Nucleus					
+YFR047C	Nucleus					
+YFR049W	Mitochondrion					
+YFR050C	Nucleus	 Endoplasmicreticulum	 Cytosol			
+YFR051C	Golgiapparatus					
+YFR052W	Cytosol					
+YFR053C	Cytosol	 Mitochondrion				
+YFR054C						
+YFR055W						
+YFR057W						
+YGL001C	Nucleus	 Endoplasmicreticulum				
+YGL003C	Nucleus					
+YGL004C	Nucleus	 Cytosol				
+YGL005C	Golgiapparatus	 Mitochondrion				
+YGL006W	Vacuole					
+YGL008C	Plasmamembrane	 Mitochondrion				
+YGL009C	Cytosol					
+YGL010W	Nucleus	 Endoplasmicreticulum				
+YGL011C	Endoplasmicreticulum	 Cytosol	 Mitochondrion	 Nucleus		
+YGL012W	Endoplasmicreticulum					
+YGL013C	Cytosol	 Nucleus				
+YGL014W						
+YGL015C						
+YGL016W	Nucleus					
+YGL017W						
+YGL018C	Mitochondrion					
+YGL019W	Nucleus					
+YGL020C	Mitochondrion	 Golgiapparatus	 Nucleus	 Endoplasmicreticulum		
+YGL021W						
+YGL022W	Nucleus	 Endoplasmicreticulum				
+YGL023C	Mitochondrion	 Vacuole				
+YGL024W						
+YGL025C	Nucleus					
+YGL026C	Nucleus					
+YGL027C	Endoplasmicreticulum	 Nucleus				
+YGL028C	Extracellular space					
+YGL029W	Nucleus					
+YGL030W	Cytosol					
+YGL032C						
+YGL035C	Nucleus					
+YGL036W						
+YGL037C	Peroxisome	 Nucleus				
+YGL038C	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YGL039W						
+YGL040C	Nucleus					
+YGL042C						
+YGL043W	Nucleus					
+YGL044C	Nucleus					
+YGL045W	Plasmamembrane					
+YGL047W	Nucleus	 Endoplasmicreticulum	 Cytosol			
+YGL048C	Cytosol	 Nucleus				
+YGL049C						
+YGL050W						
+YGL051W	Endoplasmicreticulum	 Plasmamembrane	 Golgiapparatus			
+YGL052W						
+YGL053W	Endoplasmicreticulum	 Plasmamembrane				
+YGL054C	Endoplasmicreticulum	 Golgiapparatus	 Nucleus			
+YGL055W	Nucleus	 Endoplasmicreticulum				
+YGL057C	Mitochondrion					
+YGL058W	Nucleus					
+YGL059W	Mitochondrion					
+YGL060W	Nucleus					
+YGL061C	Cytoskeleton	 Nucleus				
+YGL062W	Cytosol					
+YGL063W	Mitochondrion					
+YGL064C	Mitochondrion					
+YGL065C	Endoplasmicreticulum	 Nucleus				
+YGL066W	Nucleus	 Cytosol				
+YGL068W	Mitochondrion					
+YGL069C						
+YGL070C	Nucleus					
+YGL071W	Nucleus					
+YGL072C						
+YGL073W	Nucleus	 Mitochondrion				
+YGL074C						
+YGL075C	Cytoskeleton	 Nucleus				
+YGL077C	Plasmamembrane					
+YGL078C	Nucleus					
+YGL079W	Cytosol	 Endosome				
+YGL081W						
+YGL083W						
+YGL084C	Endoplasmicreticulum	 Plasmamembrane				
+YGL085W	Mitochondrion					
+YGL086W	Nucleus					
+YGL087C	Nucleus					
+YGL090W	Nucleus					
+YGL091C	Nucleus					
+YGL092W	Nucleus					
+YGL093W	Cytoskeleton	 Mitochondrion	 Nucleus			
+YGL094C						
+YGL095C	Cytosol	 Vacuole	 Golgiapparatus			
+YGL096W	Nucleus					
+YGL097W	Nucleus					
+YGL098W	Cytosol	 Endoplasmicreticulum	 Nucleus			
+YGL099W	Cytosol					
+YGL100W	Plasmamembrane	 Vacuole	 Nucleus			
+YGL102C						
+YGL104C	Mitochondrion					
+YGL105W						
+YGL106W	Cytoskeleton					
+YGL110C						
+YGL111W	Nucleus					
+YGL112C	Nucleus	 Cytosol				
+YGL113W	Nucleus					
+YGL114W	Vacuole					
+YGL115W	Plasmamembrane	 Nucleus				
+YGL116W	Nucleus					
+YGL117W						
+YGL119W	Mitochondrion					
+YGL120C	Mitochondrion	 Nucleus				
+YGL121C						
+YGL122C	Nucleus					
+YGL124C	Endosome	 Vacuole	 Cytosol			
+YGL125W	Mitochondrion					
+YGL126W	Endoplasmicreticulum					
+YGL127C	Nucleus					
+YGL128C	Nucleus					
+YGL129C	Mitochondrion					
+YGL130W	Nucleus					
+YGL131C	Nucleus					
+YGL132W						
+YGL133W	Nucleus					
+YGL134W						
+YGL137W	Golgiapparatus					
+YGL138C						
+YGL139W	Endoplasmicreticulum	 Mitochondrion	 Nucleus			
+YGL141W	Nucleus					
+YGL142C	Endoplasmicreticulum	 Nucleus				
+YGL143C	Mitochondrion					
+YGL144C						
+YGL145W	Nucleus	 Endoplasmicreticulum				
+YGL146C						
+YGL147C	Cytosol					
+YGL148W						
+YGL149W						
+YGL150C	Nucleus					
+YGL151W	Nucleus	 Mitochondrion				
+YGL153W	Peroxisome					
+YGL154C						
+YGL155W						
+YGL156W	Vacuole					
+YGL157W	Nucleus					
+YGL158W						
+YGL161C	Golgiapparatus					
+YGL162W	Nucleus					
+YGL163C	Nucleus					
+YGL165C						
+YGL166W	Nucleus					
+YGL167C	Golgiapparatus					
+YGL168W						
+YGL169W	Nucleus					
+YGL170C	Cytoskeleton					
+YGL171W	Nucleus					
+YGL172W	Nucleus					
+YGL173C	Nucleus	 Cytoskeleton				
+YGL174W	Nucleus					
+YGL175C	Nucleus					
+YGL177W						
+YGL178W						
+YGL179C						
+YGL180W	Vacuole	 Cytosol				
+YGL181W	Cytoskeleton	 Nucleus				
+YGL183C	Nucleus					
+YGL184C	Nucleus	 Peroxisome				
+YGL185C						
+YGL186C	Plasmamembrane					
+YGL187C	Mitochondrion					
+YGL189C	Cytosol					
+YGL190C	Nucleus	 Vacuole				
+YGL192W	Nucleus					
+YGL194C	Nucleus					
+YGL195W	Cytosol	 Mitochondrion				
+YGL197W	Mitochondrion					
+YGL198W	Golgiapparatus					
+YGL200C	Endoplasmicreticulum	 Nucleus	 Golgiapparatus			
+YGL201C	Nucleus					
+YGL202W						
+YGL204C						
+YGL205W	Peroxisome					
+YGL206C	Plasmamembrane	 Golgiapparatus				
+YGL207W	Nucleus					
+YGL208W	Plasmamembrane					
+YGL210W	Mitochondrion	 Golgiapparatus	 Endosome			
+YGL212W	Vacuole					
+YGL213C	Nucleus					
+YGL214W						
+YGL215W						
+YGL216W	Cytoskeleton	 Nucleus				
+YGL217C						
+YGL220W	Cytosol	 Nucleus				
+YGL221C	Mitochondrion					
+YGL222C	Nucleus					
+YGL223C	Golgiapparatus					
+YGL225W	Endoplasmicreticulum	 Nucleus	 Golgiapparatus	 Mitochondrion		
+YGL226C-A	Endoplasmicreticulum	 Nucleus				
+YGL226W	Mitochondrion					
+YGL227W	Nucleus					
+YGL229C	Mitochondrion					
+YGL230C	Mitochondrion					
+YGL233W	Plasmamembrane					
+YGL234W						
+YGL235W						
+YGL236C	Mitochondrion					
+YGL237C	Nucleus					
+YGL238W	Nucleus					
+YGL239C						
+YGL240W	Nucleus	 Mitochondrion				
+YGL241W	Nucleus					
+YGL242C						
+YGL244W	Nucleus					
+YGL245W	Mitochondrion					
+YGL246C	Nucleus	 Cytosol				
+YGL247W	Nucleus					
+YGL249W	Mitochondrion	 Nucleus				
+YGL250W	Nucleus					
+YGL251C	Nucleus					
+YGL252C	Nucleus					
+YGL253W	Nucleus	 Mitochondrion	 Cytosol			
+YGL254W	Nucleus					
+YGL256W	Mitochondrion					
+YGL258W	Cytosol					
+YGL259W						
+YGL263W						
+YGR002C	Nucleus					
+YGR003W	Nucleus					
+YGR004W	Peroxisome					
+YGR005C	Nucleus					
+YGR006W	Nucleus					
+YGR009C	Plasmamembrane					
+YGR010W	Nucleus					
+YGR013W	Nucleus					
+YGR014W	Plasmamembrane					
+YGR016W						
+YGR017W	Nucleus					
+YGR018C						
+YGR020C	Vacuole					
+YGR021W	Mitochondrion					
+YGR023W	Plasmamembrane					
+YGR024C	Nucleus					
+YGR026W	Plasmamembrane					
+YGR028W	Mitochondrion	 Peroxisome				
+YGR029W	Mitochondrion					
+YGR030C	Nucleus	 Cytosol				
+YGR031W	Mitochondrion					
+YGR032W	Plasmamembrane	 Cytoskeleton				
+YGR033C	Mitochondrion					
+YGR034W	Cytosol					
+YGR035C						
+YGR036C	Nucleus	 Endoplasmicreticulum				
+YGR037C	Extracellular space	 Nucleus				
+YGR038W	Endoplasmicreticulum	 Nucleus				
+YGR040W	Nucleus					
+YGR041W	Plasmamembrane					
+YGR042W	Nucleus					
+YGR045C						
+YGR046W	Mitochondrion					
+YGR047C	Nucleus					
+YGR048W	Nucleus	 Endoplasmicreticulum				
+YGR049W	Mitochondrion					
+YGR050C						
+YGR052W	Mitochondrion					
+YGR053C						
+YGR054W	Cytosol					
+YGR055W	Plasmamembrane					
+YGR056W	Nucleus					
+YGR057C						
+YGR058W	Cytosol	 Nucleus				
+YGR059W	Cytoskeleton					
+YGR060W	Endoplasmicreticulum	 Plasmamembrane	 Nucleus			
+YGR061C						
+YGR062C	Mitochondrion					
+YGR063C	Nucleus					
+YGR064W						
+YGR065C	Plasmamembrane					
+YGR066C						
+YGR067C	Nucleus					
+YGR068C						
+YGR069W						
+YGR070W						
+YGR071C	Nucleus					
+YGR072W	Nucleus					
+YGR073C						
+YGR074W	Nucleus	 Cytosol				
+YGR075C	Nucleus					
+YGR076C	Mitochondrion					
+YGR077C	Peroxisome					
+YGR078C	Cytosol					
+YGR079W						
+YGR080W	Cytoskeleton					
+YGR081C	Nucleus					
+YGR082W	Mitochondrion					
+YGR083C						
+YGR084C	Mitochondrion					
+YGR085C	Nucleus	 Cytosol				
+YGR086C	Plasmamembrane	 Mitochondrion				
+YGR087C						
+YGR088W						
+YGR089W	Endoplasmicreticulum	 Nucleus				
+YGR090W	Nucleus					
+YGR091W	Mitochondrion	 Nucleus				
+YGR092W	Cytoskeleton	 Nucleus				
+YGR094W	Mitochondrion					
+YGR095C	Nucleus					
+YGR097W	Nucleus					
+YGR098C	Cytoskeleton	 Nucleus	 Mitochondrion			
+YGR099W	Nucleus					
+YGR100W						
+YGR101W	Mitochondrion					
+YGR102C	Mitochondrion					
+YGR103W	Nucleus					
+YGR104C	Nucleus					
+YGR105W	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YGR107W						
+YGR108W	Nucleus					
+YGR109C	Nucleus					
+YGR110W	Mitochondrion					
+YGR111W	Nucleus					
+YGR113W	Nucleus	 Cytoskeleton				
+YGR114C						
+YGR115C						
+YGR116W	Mitochondrion	 Nucleus				
+YGR117C						
+YGR119C	Nucleus					
+YGR120C	Golgiapparatus					
+YGR121C	Plasmamembrane					
+YGR122W	Plasmamembrane	 Nucleus				
+YGR123C	Nucleus					
+YGR124W						
+YGR125W	Vacuole					
+YGR126W	Nucleus					
+YGR128C	Nucleus					
+YGR129W	Cytosol	 Nucleus				
+YGR130C						
+YGR131W	Plasmamembrane					
+YGR132C	Mitochondrion					
+YGR133W	Peroxisome					
+YGR134W	Nucleus					
+YGR135W	Endoplasmicreticulum	 Cytosol	 Nucleus			
+YGR136W	Nucleus	 Cytoskeleton				
+YGR138C	Plasmamembrane	 Vacuole				
+YGR139W						
+YGR140W	Cytoskeleton	 Nucleus				
+YGR141W	Vacuole					
+YGR142W	Cytosol	 Endosome	 Nucleus			
+YGR143W						
+YGR144W	Cytosol	 Nucleus				
+YGR145W	Nucleus					
+YGR146C						
+YGR148C	Cytosol					
+YGR149W						
+YGR150C	Mitochondrion					
+YGR151C						
+YGR152C	Plasmamembrane					
+YGR153W						
+YGR154C	Peroxisome					
+YGR155W	Mitochondrion					
+YGR156W	Cytosol	 Nucleus				
+YGR157W	Endoplasmicreticulum					
+YGR158C	Nucleus					
+YGR159C	Mitochondrion	 Nucleus				
+YGR160W						
+YGR161C	Nucleus					
+YGR161C-D	Nucleus					
+YGR161W-B	Nucleus					
+YGR162W	Mitochondrion					
+YGR163W	Nucleus	 Vacuole	 Endosome			
+YGR165W	Mitochondrion					
+YGR166W	Golgiapparatus					
+YGR167W	Plasmamembrane	 Golgiapparatus				
+YGR168C						
+YGR169C	Mitochondrion					
+YGR170W	Golgiapparatus	 Endosome	 Vacuole			
+YGR171C	Mitochondrion					
+YGR172C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YGR173W						
+YGR174C	Mitochondrion					
+YGR175C	Endoplasmicreticulum	 Nucleus				
+YGR177C	Endoplasmicreticulum	 Nucleus				
+YGR178C	Nucleus	 Mitochondrion				
+YGR179C	Nucleus					
+YGR180C	Nucleus					
+YGR181W	Mitochondrion					
+YGR182C						
+YGR184C						
+YGR185C	Nucleus					
+YGR186W	Nucleus					
+YGR187C	Nucleus					
+YGR188C	Nucleus					
+YGR189C	Extracellular space					
+YGR191W	Plasmamembrane					
+YGR192C	Mitochondrion	 Plasmamembrane				
+YGR193C	Mitochondrion					
+YGR194C						
+YGR195W	Nucleus					
+YGR196C						
+YGR197C	Plasmamembrane					
+YGR198W	Cytosol	 Endosome	 Cytoskeleton	 Plasmamembrane		
+YGR199W	Nucleus	 Endoplasmicreticulum				
+YGR200C	Nucleus					
+YGR201C						
+YGR202C	Nucleus	 Golgiapparatus				
+YGR203W	Nucleus					
+YGR204W	Nucleus					
+YGR205W	Nucleus					
+YGR206W	Cytosol	 Endosome				
+YGR207C	Mitochondrion					
+YGR208W	Nucleus					
+YGR209C	Golgiapparatus	 Nucleus	 Vacuole	 Cytosol		
+YGR210C						
+YGR211W	Nucleus					
+YGR213C	Plasmamembrane					
+YGR214W	Cytosol					
+YGR215W	Mitochondrion					
+YGR216C	Endoplasmicreticulum					
+YGR217W	Plasmamembrane					
+YGR218W	Cytoskeleton	 Nucleus				
+YGR219W						
+YGR220C	Mitochondrion					
+YGR221C	Plasmamembrane					
+YGR222W	Mitochondrion					
+YGR223C	Endosome	 Vacuole				
+YGR224W	Plasmamembrane					
+YGR225W	Nucleus					
+YGR227W	Nucleus	 Endoplasmicreticulum				
+YGR228W						
+YGR229C	Nucleus					
+YGR231C	Mitochondrion					
+YGR232W	Cytosol	 Nucleus				
+YGR233C	Nucleus					
+YGR234W	Nucleus	 Mitochondrion	 Cytosol			
+YGR235C	Mitochondrion					
+YGR236C	Mitochondrion					
+YGR237C						
+YGR238C						
+YGR239C	Peroxisome	 Cytosol				
+YGR240C	Mitochondrion	 Cytosol				
+YGR241C	Cytoskeleton	 Plasmamembrane				
+YGR242W						
+YGR243W	Mitochondrion					
+YGR244C	Mitochondrion					
+YGR245C	Nucleus					
+YGR246C	Nucleus					
+YGR247W	Golgiapparatus					
+YGR249W	Nucleus					
+YGR250C						
+YGR251W	Nucleus					
+YGR252W	Cytosol	 Nucleus				
+YGR253C	Nucleus	 Cytosol	 Endoplasmicreticulum			
+YGR254W	Plasmamembrane	 Cytosol	 Vacuole	 Mitochondrion		
+YGR255C	Mitochondrion					
+YGR256W	Cytosol	 Plasmamembrane				
+YGR257C	Mitochondrion					
+YGR258C	Nucleus					
+YGR260W	Mitochondrion	 Plasmamembrane				
+YGR261C	Golgiapparatus					
+YGR262C	Nucleus					
+YGR263C	Nucleus	 Endoplasmicreticulum				
+YGR264C						
+YGR266W	Mitochondrion	 Plasmamembrane				
+YGR267C	Nucleus					
+YGR268C						
+YGR269W						
+YGR270W	Cytosol	 Endoplasmicreticulum	 Nucleus			
+YGR271W						
+YGR274C	Nucleus	 Cytosol				
+YGR275W	Nucleus					
+YGR276C	Nucleus					
+YGR277C	Nucleus					
+YGR278W	Nucleus					
+YGR279C	Extracellular space	 Vacuole				
+YGR280C	Nucleus					
+YGR281W	Plasmamembrane					
+YGR282C	Extracellular space					
+YGR283C	Nucleus					
+YGR284C	Endoplasmicreticulum	 Golgiapparatus	 Nucleus			
+YGR285C	Mitochondrion	 Nucleus				
+YGR289C	Plasmamembrane					
+YGR290W						
+YGR291C						
+YGR292W	Plasmamembrane					
+YGR293C						
+YGR294W						
+YGR295C	Vacuole					
+YGR296W	Nucleus	 Mitochondrion				
+YHL001W	Cytosol					
+YHL002W	Endosome					
+YHL003C	Nucleus	 Endoplasmicreticulum				
+YHL004W	Mitochondrion					
+YHL005C						
+YHL006C	Nucleus					
+YHL007C	Nucleus	 Plasmamembrane				
+YHL008C	Vacuole					
+YHL009C	Nucleus					
+YHL010C						
+YHL011C						
+YHL014C	Mitochondrion					
+YHL015W	Cytosol					
+YHL016C	Plasmamembrane					
+YHL017W	Golgiapparatus					
+YHL018W	Mitochondrion					
+YHL019C	Golgiapparatus					
+YHL020C	Nucleus	 Endoplasmicreticulum				
+YHL021C	Mitochondrion					
+YHL022C	Nucleus					
+YHL023C	Vacuole					
+YHL024W						
+YHL025W	Cytosol	 Nucleus				
+YHL026C						
+YHL027W	Nucleus					
+YHL029C						
+YHL030W	Nucleus					
+YHL031C	Golgiapparatus					
+YHL032C	Mitochondrion					
+YHL033C	Cytosol					
+YHL034C	Nucleus					
+YHL035C	Mitochondrion	 Vacuole				
+YHL036W						
+YHL038C	Mitochondrion					
+YHL039W						
+YHL042W						
+YHL043W						
+YHL044W	Plasmamembrane					
+YHL045W						
+YHL046C						
+YHL047C	Endosome	 Plasmamembrane				
+YHL048W	Nucleus					
+YHL049C						
+YHL050C						
+YHR001W	Endoplasmicreticulum					
+YHR002W	Mitochondrion					
+YHR003C	Mitochondrion					
+YHR004C	Mitochondrion	 Nucleus	 Endoplasmicreticulum			
+YHR005C	Plasmamembrane	 Endosome				
+YHR005C-A	Mitochondrion					
+YHR007C	Endoplasmicreticulum					
+YHR008C	Mitochondrion					
+YHR009C	Endosome					
+YHR011W	Mitochondrion					
+YHR012W	Endosome					
+YHR013C						
+YHR014W	Cytoskeleton	 Nucleus				
+YHR015W						
+YHR016C	Cytoskeleton					
+YHR018C	Cytosol					
+YHR019C	Cytosol					
+YHR020W						
+YHR022C						
+YHR023W	Cytoskeleton					
+YHR024C	Mitochondrion					
+YHR025W						
+YHR026W	Vacuole					
+YHR027C	Cytosol	 Endoplasmicreticulum	 Nucleus			
+YHR028C	Vacuole					
+YHR030C	Nucleus					
+YHR031C	Nucleus					
+YHR032W						
+YHR033W						
+YHR034C	Nucleus					
+YHR035W	Golgiapparatus	 Cytosol				
+YHR036W	Endoplasmicreticulum	 Nucleus				
+YHR038W	Mitochondrion					
+YHR039C	Endoplasmicreticulum					
+YHR039C-A	Vacuole					
+YHR040W	Nucleus					
+YHR041C	Nucleus					
+YHR042W	Mitochondrion	 Nucleus	 Endoplasmicreticulum	 Plasmamembrane		
+YHR043C	Nucleus					
+YHR044C						
+YHR045W	Endoplasmicreticulum					
+YHR046C	Nucleus					
+YHR047C	Nucleus					
+YHR048W	Plasmamembrane					
+YHR049W	Nucleus					
+YHR050W	Vacuole	 Mitochondrion				
+YHR051W	Mitochondrion					
+YHR052W	Nucleus					
+YHR053C	Cytosol					
+YHR056C	Nucleus					
+YHR057C	Extracellular space					
+YHR058C	Nucleus					
+YHR059W	Mitochondrion					
+YHR060W	Endoplasmicreticulum	 Nucleus				
+YHR061C	Cytoskeleton	 Nucleus				
+YHR062C	Nucleus	 Cytosol				
+YHR063C						
+YHR064C						
+YHR065C	Nucleus					
+YHR066W	Nucleus					
+YHR067W	Mitochondrion					
+YHR068W						
+YHR069C	Nucleus					
+YHR070W	Nucleus	 Mitochondrion				
+YHR071W	Nucleus					
+YHR072W	Nucleus	 Endoplasmicreticulum				
+YHR072W-A	Nucleus					
+YHR073W	Endoplasmicreticulum					
+YHR074W	Nucleus					
+YHR075C	Mitochondrion					
+YHR076W	Nucleus	 Mitochondrion				
+YHR077C						
+YHR078W						
+YHR079C	Endoplasmicreticulum	 Nucleus				
+YHR079C-A	Nucleus					
+YHR080C	Mitochondrion					
+YHR081W	Nucleus					
+YHR082C	Nucleus					
+YHR083W	Mitochondrion					
+YHR084W	Nucleus					
+YHR085W	Nucleus	 Cytosol				
+YHR086W	Nucleus	 Mitochondrion				
+YHR087W	Nucleus					
+YHR088W	Nucleus					
+YHR089C	Nucleus					
+YHR090C	Nucleus	 Cytosol				
+YHR091C	Mitochondrion					
+YHR092C	Plasmamembrane					
+YHR094C	Plasmamembrane					
+YHR096C	Plasmamembrane					
+YHR097C	Nucleus					
+YHR098C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YHR099W	Nucleus					
+YHR100C	Mitochondrion					
+YHR102W						
+YHR103W	Golgiapparatus					
+YHR105W	Endosome					
+YHR106W	Mitochondrion					
+YHR107C	Cytoskeleton					
+YHR108W	Golgiapparatus					
+YHR109W	Cytosol					
+YHR110W	Nucleus	 Endoplasmicreticulum				
+YHR111W	Cytosol					
+YHR112C	Nucleus					
+YHR113W	Vacuole					
+YHR114W	Cytoskeleton	 Plasmamembrane				
+YHR115C						
+YHR116W	Mitochondrion					
+YHR117W	Mitochondrion					
+YHR118C	Nucleus					
+YHR119W	Nucleus					
+YHR120W	Mitochondrion					
+YHR121W	Nucleus					
+YHR122W	Nucleus					
+YHR123W	Golgiapparatus					
+YHR124W	Nucleus					
+YHR127W	Nucleus					
+YHR128W						
+YHR129C	Cytoskeleton					
+YHR130C						
+YHR132C	Vacuole					
+YHR133C	Endoplasmicreticulum	 Cytosol	 Nucleus			
+YHR134W	Nucleus					
+YHR135C	Mitochondrion	 Plasmamembrane	 Endoplasmicreticulum			
+YHR136C						
+YHR137W	Nucleus					
+YHR138C						
+YHR140W	Nucleus	 Endoplasmicreticulum				
+YHR142W	Endoplasmicreticulum	 Nucleus				
+YHR143W	Extracellular space					
+YHR143W-A	Nucleus					
+YHR144C						
+YHR145C						
+YHR147C	Mitochondrion					
+YHR148W	Nucleus					
+YHR149C						
+YHR151C						
+YHR152W	Nucleus					
+YHR154W	Nucleus					
+YHR156C	Nucleus					
+YHR157W	Nucleus					
+YHR158C						
+YHR159W						
+YHR160C	Peroxisome	 Cytosol				
+YHR161C	Plasmamembrane	 Cytoskeleton				
+YHR163W	Nucleus					
+YHR164C	Nucleus					
+YHR165C	Nucleus					
+YHR166C	Nucleus					
+YHR167W	Nucleus					
+YHR168W	Mitochondrion					
+YHR169W	Nucleus					
+YHR170W	Nucleus	 Cytosol				
+YHR171W	Cytosol	 Mitochondrion				
+YHR172W	Nucleus	 Cytoskeleton				
+YHR174W	Plasmamembrane	 Cytosol	 Vacuole	 Mitochondrion		
+YHR175W	Vacuole					
+YHR177W	Nucleus					
+YHR178W	Nucleus					
+YHR179W	Nucleus	 Mitochondrion				
+YHR180W						
+YHR182W						
+YHR183W	Mitochondrion					
+YHR184W						
+YHR185C	Cytoskeleton	 Nucleus				
+YHR186C	Plasmamembrane	 Vacuole	 Mitochondrion			
+YHR187W	Nucleus					
+YHR188C	Endoplasmicreticulum	 Nucleus				
+YHR189W	Mitochondrion					
+YHR190W	Nucleus	 Mitochondrion	 Endoplasmicreticulum			
+YHR191C	Nucleus					
+YHR193C	Nucleus					
+YHR194W	Mitochondrion	 Nucleus				
+YHR195W	Endoplasmicreticulum	 Nucleus				
+YHR196W	Nucleus					
+YHR197W	Nucleus	 Cytosol				
+YHR198C	Mitochondrion					
+YHR199C	Mitochondrion					
+YHR200W						
+YHR201C	Cytosol	 Plasmamembrane	 Mitochondrion			
+YHR203C	Cytosol					
+YHR204W	Endoplasmicreticulum					
+YHR205W	Vacuole	 Nucleus				
+YHR206W	Nucleus	 Cytosol				
+YHR207C	Nucleus					
+YHR208W	Mitochondrion					
+YHR209W						
+YHR211W	Extracellular space					
+YHR212W-A						
+YHR214C-B	Nucleus					
+YHR214W-A						
+YHR215W	Vacuole					
+YHR216W						
+YIL001W						
+YIL002C	Cytoskeleton					
+YIL004C	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YIL005W	Nucleus	 Endoplasmicreticulum				
+YIL006W	Mitochondrion					
+YIL007C	Cytosol	 Nucleus				
+YIL008W	Cytosol	 Nucleus				
+YIL009C-A	Nucleus					
+YIL009W						
+YIL010W	Nucleus					
+YIL011W	Extracellular space					
+YIL013C						
+YIL014W	Golgiapparatus					
+YIL016W	Mitochondrion	 Nucleus	 Endoplasmicreticulum			
+YIL017C	Nucleus					
+YIL018W	Cytosol					
+YIL019W	Nucleus					
+YIL020C	Nucleus					
+YIL021W	Nucleus					
+YIL022W	Mitochondrion					
+YIL023C	Endoplasmicreticulum	 Nucleus				
+YIL024C						
+YIL025C						
+YIL026C	Nucleus	 Cytosol				
+YIL027C	Nucleus	 Endoplasmicreticulum				
+YIL028W						
+YIL029C						
+YIL030C	Endoplasmicreticulum	 Nucleus				
+YIL031W	Nucleus					
+YIL032C						
+YIL033C	Plasmamembrane	 Nucleus				
+YIL034C	Plasmamembrane	 Cytoskeleton				
+YIL035C	Nucleus					
+YIL037C						
+YIL038C	Nucleus					
+YIL039W	Endoplasmicreticulum	 Nucleus				
+YIL040W	Endoplasmicreticulum	 Nucleus				
+YIL041W	Golgiapparatus					
+YIL042C	Mitochondrion					
+YIL044C	Golgiapparatus					
+YIL045W						
+YIL046W	Nucleus					
+YIL047C	Mitochondrion	 Plasmamembrane				
+YIL048W	Golgiapparatus	 Endosome				
+YIL049W	Nucleus	 Endoplasmicreticulum				
+YIL050W	Nucleus					
+YIL051C	Mitochondrion					
+YIL052C	Cytosol					
+YIL053W	Nucleus					
+YIL054W						
+YIL055C	Mitochondrion					
+YIL056W	Nucleus					
+YIL057C						
+YIL059C						
+YIL060W	Mitochondrion					
+YIL061C	Nucleus					
+YIL062C	Mitochondrion	 Cytoskeleton				
+YIL063C	Nucleus	 Cytosol				
+YIL064W						
+YIL065C	Peroxisome	 Mitochondrion				
+YIL066C	Mitochondrion					
+YIL068C						
+YIL070C	Mitochondrion					
+YIL071C	Nucleus					
+YIL072W	Nucleus					
+YIL074C						
+YIL075C	Cytosol	 Nucleus				
+YIL076W	Golgiapparatus					
+YIL077C	Mitochondrion					
+YIL078W	Mitochondrion					
+YIL079C	Nucleus					
+YIL082W						
+YIL082W-A	Nucleus					
+YIL084C	Cytosol	 Nucleus				
+YIL085C	Golgiapparatus					
+YIL086C						
+YIL088C	Plasmamembrane	 Vacuole				
+YIL091C	Nucleus					
+YIL092W	Nucleus					
+YIL093C	Mitochondrion					
+YIL094C	Mitochondrion					
+YIL095W	Cytoskeleton					
+YIL096C	Nucleus					
+YIL097W	Nucleus					
+YIL098C	Mitochondrion					
+YIL101C	Nucleus					
+YIL103W						
+YIL104C	Cytosol	 Nucleus				
+YIL105C	Plasmamembrane	 Mitochondrion				
+YIL106W	Cytoskeleton	 Nucleus				
+YIL108W						
+YIL109C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YIL110W	Nucleus					
+YIL111W	Mitochondrion					
+YIL112W	Nucleus					
+YIL113W	Nucleus	 Cytosol				
+YIL114C	Mitochondrion					
+YIL115C	Nucleus					
+YIL117C						
+YIL118W	Cytosol	 Plasmamembrane				
+YIL119C	Nucleus					
+YIL120W	Plasmamembrane					
+YIL121W	Plasmamembrane					
+YIL122W	Nucleus					
+YIL124W	Endoplasmicreticulum	 Mitochondrion				
+YIL125W	Mitochondrion					
+YIL126W	Nucleus					
+YIL128W	Nucleus					
+YIL129C	Mitochondrion					
+YIL130W	Nucleus					
+YIL131C	Cytosol	 Nucleus				
+YIL132C	Nucleus					
+YIL134W	Mitochondrion					
+YIL135C						
+YIL136W	Mitochondrion					
+YIL137C						
+YIL138C	Cytoskeleton					
+YIL139C	Mitochondrion					
+YIL140W	Plasmamembrane	 Cytoskeleton				
+YIL141W						
+YIL142W	Cytosol					
+YIL143C	Nucleus	 Cytosol				
+YIL144W	Nucleus					
+YIL145C	Nucleus					
+YIL147C	Plasmamembrane					
+YIL148W	Cytosol	 Nucleus	 Mitochondrion			
+YIL149C	Cytoskeleton	 Mitochondrion	 Nucleus			
+YIL150C	Nucleus					
+YIL151C						
+YIL152W						
+YIL153W	Nucleus					
+YIL154C						
+YIL156W						
+YIL157C	Mitochondrion					
+YIL158W	Nucleus	 Vacuole				
+YIL159W						
+YIL160C	Mitochondrion	 Peroxisome				
+YIL162W	Extracellular space	 Mitochondrion				
+YIL163C						
+YIL166C						
+YIL169C						
+YIL172C						
+YIL173W	Endosome	 Golgiapparatus				
+YIL177C						
+YIR001C						
+YIR002C	Nucleus					
+YIR003W	Cytoskeleton					
+YIR004W	Cytosol					
+YIR005W	Nucleus					
+YIR006C	Plasmamembrane	 Cytoskeleton	 Endosome	 Nucleus		
+YIR008C	Nucleus					
+YIR009W	Nucleus					
+YIR010W	Nucleus	 Cytoskeleton				
+YIR011C	Nucleus					
+YIR012W	Cytosol					
+YIR013C	Nucleus					
+YIR014W	Vacuole					
+YIR016W						
+YIR017C	Nucleus					
+YIR018W	Nucleus					
+YIR021W	Mitochondrion					
+YIR022W	Nucleus	 Endoplasmicreticulum				
+YIR023W	Nucleus					
+YIR024C	Mitochondrion					
+YIR025W	Nucleus					
+YIR026C	Nucleus					
+YIR027C						
+YIR028W						
+YIR031C	Peroxisome					
+YIR032C						
+YIR033W	Nucleus	 Endoplasmicreticulum				
+YIR034C						
+YIR035C						
+YIR036C						
+YIR037W	Mitochondrion	 Peroxisome				
+YIR038C	Plasmamembrane	 Endoplasmicreticulum	 Nucleus	 Mitochondrion		
+YIR039C	Plasmamembrane					
+YIR040C						
+YIR042C						
+YJL001W	Nucleus	 Endoplasmicreticulum	 Cytosol			
+YJL002C	Nucleus	 Endoplasmicreticulum				
+YJL004C	Golgiapparatus					
+YJL005W	Plasmamembrane	 Endoplasmicreticulum	 Mitochondrion	 Nucleus		
+YJL006C	Nucleus	 Cytosol				
+YJL008C	Cytosol					
+YJL010C	Nucleus					
+YJL011C	Nucleus	 Cytosol				
+YJL012C	Vacuole	 Endoplasmicreticulum				
+YJL013C	Nucleus					
+YJL014W	Cytosol					
+YJL015C						
+YJL016W						
+YJL019W	Nucleus	 Cytoskeleton				
+YJL020C	Cytoskeleton					
+YJL023C	Mitochondrion					
+YJL024C	Golgiapparatus					
+YJL025W	Nucleus					
+YJL026W	Nucleus					
+YJL029C	Endosome	 Golgiapparatus				
+YJL030W	Nucleus					
+YJL031C						
+YJL032W						
+YJL033W	Nucleus					
+YJL034W	Endoplasmicreticulum					
+YJL035C	Nucleus					
+YJL036W	Cytosol	 Endosome				
+YJL039C	Nucleus					
+YJL041W	Nucleus					
+YJL042W	Cytoskeleton					
+YJL043W	Mitochondrion					
+YJL044C	Endosome	 Golgiapparatus				
+YJL045W	Mitochondrion					
+YJL047C	Nucleus					
+YJL048C	Nucleus					
+YJL050W	Nucleus					
+YJL052W	Plasmamembrane	 Mitochondrion				
+YJL053W	Vacuole	 Endosome				
+YJL054W	Mitochondrion					
+YJL055W	Nucleus					
+YJL056C	Nucleus					
+YJL057C						
+YJL058C	Vacuole	 Plasmamembrane				
+YJL059W	Vacuole					
+YJL060W	Mitochondrion					
+YJL061W	Nucleus	 Cytosol				
+YJL062W	Nucleus	 Plasmamembrane	 Endoplasmicreticulum			
+YJL063C	Mitochondrion					
+YJL064W						
+YJL065C	Nucleus					
+YJL066C	Mitochondrion					
+YJL067W						
+YJL068C	Cytosol					
+YJL069C	Nucleus					
+YJL070C	Mitochondrion					
+YJL071W	Mitochondrion					
+YJL072C	Nucleus					
+YJL074C	Nucleus					
+YJL075C						
+YJL076W	Nucleus					
+YJL078C	Extracellular space					
+YJL079C	Vacuole	 Endoplasmicreticulum	 Nucleus	 Extracellularspace		
+YJL080C	Nucleus	 Endoplasmicreticulum				
+YJL081C	Nucleus					
+YJL082W	Nucleus	 Mitochondrion				
+YJL083W						
+YJL084C	Endosome					
+YJL085W	Plasmamembrane					
+YJL086C						
+YJL087C	Nucleus					
+YJL088W	Cytosol					
+YJL089W	Nucleus					
+YJL090C	Nucleus					
+YJL091C	Nucleus	 Endoplasmicreticulum				
+YJL092W	Nucleus					
+YJL093C	Plasmamembrane					
+YJL094C	Golgiapparatus	 Mitochondrion				
+YJL095W						
+YJL096W	Mitochondrion					
+YJL097W	Nucleus	 Vacuole	 Endoplasmicreticulum			
+YJL098W	Mitochondrion					
+YJL099W	Golgiapparatus					
+YJL100W	Plasmamembrane	 Vacuole				
+YJL102W	Mitochondrion					
+YJL106W	Nucleus					
+YJL107C						
+YJL108C						
+YJL109C	Nucleus	 Mitochondrion				
+YJL110C	Nucleus					
+YJL111W	Cytosol					
+YJL112W	Mitochondrion					
+YJL114W	Nucleus					
+YJL115W	Cytosol	 Nucleus				
+YJL117W	Endoplasmicreticulum					
+YJL118W						
+YJL120W						
+YJL122W	Nucleus					
+YJL123C	Golgiapparatus					
+YJL124C	Nucleus					
+YJL125C	Nucleus					
+YJL128C						
+YJL129C	Plasmamembrane					
+YJL130C	Mitochondrion					
+YJL131C	Mitochondrion					
+YJL133W	Mitochondrion					
+YJL134W	Nucleus	 Endoplasmicreticulum				
+YJL135W						
+YJL137C						
+YJL138C	Plasmamembrane					
+YJL139C	Golgiapparatus					
+YJL140W	Nucleus					
+YJL141C	Nucleus					
+YJL142C						
+YJL143W	Mitochondrion					
+YJL145W	Nucleus	 Plasmamembrane	 Endoplasmicreticulum	 Cytosol		
+YJL146W	Nucleus					
+YJL149W						
+YJL151C	Endosome	 Vacuole				
+YJL152W						
+YJL153C						
+YJL154C	Endosome	 Vacuole				
+YJL155C						
+YJL156C	Plasmamembrane					
+YJL157C	Nucleus					
+YJL158C	Extracellular space	 Plasmamembrane	 Endoplasmicreticulum			
+YJL159W	Extracellular space					
+YJL160C	Extracellular space					
+YJL162C	Nucleus					
+YJL163C						
+YJL164C	Nucleus					
+YJL165C						
+YJL166W	Mitochondrion					
+YJL167W	Endoplasmicreticulum					
+YJL168C	Cytosol	 Nucleus				
+YJL170C	Plasmamembrane					
+YJL172W	Vacuole					
+YJL173C	Nucleus					
+YJL174W	Extracellular space					
+YJL175W						
+YJL176C	Nucleus	 Cytosol				
+YJL178C	Mitochondrion	 Golgiapparatus				
+YJL179W	Cytosol					
+YJL180C	Mitochondrion					
+YJL181W						
+YJL182C						
+YJL183W	Golgiapparatus					
+YJL184W	Nucleus					
+YJL185C	Peroxisome					
+YJL186W	Golgiapparatus					
+YJL187C	Nucleus					
+YJL189W	Cytosol					
+YJL190C	Cytosol					
+YJL191W	Cytosol	 Nucleus				
+YJL192C	Endoplasmicreticulum	 Nucleus				
+YJL193W						
+YJL194W	Nucleus					
+YJL195C						
+YJL196C	Nucleus	 Endoplasmicreticulum				
+YJL197W	Nucleus					
+YJL198W	Plasmamembrane					
+YJL199C						
+YJL200C	Mitochondrion					
+YJL201W						
+YJL202C						
+YJL203W	Nucleus					
+YJL204C	Endosome	 Golgiapparatus				
+YJL207C	Golgiapparatus					
+YJL208C	Mitochondrion	 Nucleus				
+YJL209W	Mitochondrion					
+YJL210W	Peroxisome					
+YJL211C						
+YJL212C	Plasmamembrane					
+YJL213W						
+YJL214W	Plasmamembrane					
+YJL215C						
+YJL218W						
+YJL219W	Plasmamembrane					
+YJL222W	Golgiapparatus					
+YJL222W-A						
+YJL222W-B						
+YJL225C						
+YJR001W	Vacuole					
+YJR002W	Nucleus					
+YJR003C	Mitochondrion					
+YJR004C	Extracellular space					
+YJR005W	Plasmamembrane					
+YJR006W	Nucleus	 Cytosol				
+YJR007W						
+YJR008W	Nucleus					
+YJR009C	Plasmamembrane	 Mitochondrion				
+YJR010C-A	Nucleus	 Endoplasmicreticulum				
+YJR010W	Mitochondrion					
+YJR011C						
+YJR012C						
+YJR014W						
+YJR015W	Endoplasmicreticulum	 Nucleus				
+YJR016C	Mitochondrion					
+YJR017C	Nucleus					
+YJR019C	Mitochondrion	 Peroxisome				
+YJR020W						
+YJR021C	Nucleus					
+YJR022W	Nucleus					
+YJR023C						
+YJR024C						
+YJR025C	Nucleus					
+YJR027W	Nucleus					
+YJR028W	Nucleus					
+YJR029W	Nucleus					
+YJR030C						
+YJR031C	Golgiapparatus	 Cytosol				
+YJR032W	Cytosol					
+YJR033C						
+YJR034W	Mitochondrion					
+YJR035W	Nucleus					
+YJR037W						
+YJR038C						
+YJR040W	Plasmamembrane	 Endoplasmicreticulum	 Endosome	 Vacuole	 Golgiapparatus	 Nucleus
+YJR041C	Nucleus					
+YJR042W	Nucleus					
+YJR043C	Nucleus					
+YJR044C	Endosome					
+YJR045C	Mitochondrion	 Nucleus				
+YJR047C	Cytosol					
+YJR048W	Mitochondrion					
+YJR049C	Nucleus					
+YJR050W	Nucleus					
+YJR051W	Mitochondrion					
+YJR052W	Nucleus					
+YJR053W	Cytoskeleton					
+YJR054W	Plasmamembrane	 Vacuole				
+YJR055W	Nucleus					
+YJR056C	Nucleus					
+YJR057W	Nucleus					
+YJR058C	Plasmamembrane					
+YJR059W	Plasmamembrane	 Nucleus				
+YJR060W	Mitochondrion	 Nucleus				
+YJR061W						
+YJR062C	Mitochondrion					
+YJR063W	Nucleus					
+YJR064W	Cytosol					
+YJR065C	Cytoskeleton	 Plasmamembrane				
+YJR066W	Plasmamembrane	 Endosome	 Vacuole	 Golgiapparatus	 Nucleus	
+YJR067C	Nucleus					
+YJR068W	Nucleus					
+YJR069C	Nucleus					
+YJR070C	Nucleus					
+YJR072C						
+YJR073C	Endoplasmicreticulum	 Nucleus	 Mitochondrion			
+YJR074W	Nucleus					
+YJR075W	Golgiapparatus					
+YJR076C	Cytoskeleton					
+YJR077C	Mitochondrion					
+YJR079W						
+YJR080C	Mitochondrion					
+YJR082C	Nucleus					
+YJR083C						
+YJR084W	Nucleus					
+YJR086W	Plasmamembrane					
+YJR087W						
+YJR089W	Cytoskeleton	 Nucleus	 Mitochondrion			
+YJR090C	Cytoskeleton	 Nucleus				
+YJR091C	Mitochondrion					
+YJR092W	Cytoskeleton					
+YJR093C	Nucleus					
+YJR094C	Nucleus					
+YJR095W	Mitochondrion					
+YJR097W	Nucleus					
+YJR098C	Mitochondrion					
+YJR099W						
+YJR100C	Mitochondrion					
+YJR101W	Mitochondrion					
+YJR102C	Endosome					
+YJR103W	Cytosol					
+YJR104C	Mitochondrion	 Nucleus	 Cytosol			
+YJR105W	Nucleus					
+YJR106W						
+YJR108W						
+YJR109C						
+YJR110W						
+YJR112W	Nucleus					
+YJR113C	Mitochondrion					
+YJR115W						
+YJR116W						
+YJR117W	Mitochondrion	 Nucleus	 Endoplasmicreticulum			
+YJR119C	Nucleus					
+YJR120W						
+YJR121W	Mitochondrion					
+YJR122W	Mitochondrion					
+YJR123W	Cytosol					
+YJR124C	Vacuole					
+YJR125C	Cytoskeleton	 Endosome	 Golgiapparatus			
+YJR126C						
+YJR127C	Nucleus					
+YJR130C	Nucleus					
+YJR131W	Endoplasmicreticulum	 Nucleus				
+YJR132W	Nucleus					
+YJR133W						
+YJR134C	Golgiapparatus					
+YJR135C	Nucleus					
+YJR135W-A	Mitochondrion					
+YJR136C	Nucleus					
+YJR138W	Vacuole					
+YJR139C	Nucleus					
+YJR140C	Nucleus					
+YJR141W						
+YJR143C	Nucleus	 Endoplasmicreticulum				
+YJR144W	Mitochondrion					
+YJR146W	Nucleus					
+YJR148W	Nucleus					
+YJR149W						
+YJR152W	Plasmamembrane					
+YJR154W						
+YJR157W						
+YJR158W	Plasmamembrane					
+YJR159W						
+YJR161C	Vacuole					
+YJR162C						
+YKL001C						
+YKL002W	Endosome					
+YKL003C	Mitochondrion					
+YKL004W	Golgiapparatus					
+YKL006C-A	Golgiapparatus					
+YKL007W	Cytoskeleton	 Plasmamembrane				
+YKL008C	Nucleus	 Endoplasmicreticulum				
+YKL009W	Nucleus					
+YKL010C	Mitochondrion	 Nucleus				
+YKL011C	Mitochondrion					
+YKL012W	Nucleus					
+YKL013C	Cytoskeleton					
+YKL014C	Nucleus					
+YKL015W	Nucleus					
+YKL016C	Mitochondrion					
+YKL017C	Nucleus					
+YKL018W	Nucleus					
+YKL019W						
+YKL020C	Endoplasmicreticulum	 Nucleus				
+YKL021C	Nucleus					
+YKL022C	Nucleus	 Cytosol				
+YKL023W						
+YKL024C	Nucleus					
+YKL025C						
+YKL026C	Peroxisome	 Mitochondrion				
+YKL028W	Nucleus	 Mitochondrion				
+YKL029C	Mitochondrion					
+YKL033W	Nucleus	 Mitochondrion				
+YKL034W	Golgiapparatus					
+YKL035W	Plasmamembrane					
+YKL036C						
+YKL038W	Nucleus					
+YKL039W	Endosome	 Golgiapparatus				
+YKL040C	Mitochondrion					
+YKL042W	Nucleus	 Cytoskeleton				
+YKL043W	Nucleus					
+YKL044W	Nucleus	 Endoplasmicreticulum				
+YKL045W	Nucleus					
+YKL047W						
+YKL048C	Cytoskeleton					
+YKL049C	Nucleus					
+YKL050C						
+YKL051W	Plasmamembrane					
+YKL052C	Nucleus	 Cytoskeleton				
+YKL054C	Nucleus					
+YKL055C	Mitochondrion					
+YKL056C	Cytoskeleton	 Cytosol	 Mitochondrion			
+YKL057C	Nucleus					
+YKL058W	Nucleus					
+YKL059C	Nucleus	 Cytosol				
+YKL060C	Mitochondrion	 Cytosol				
+YKL061W	Endosome	 Cytosol				
+YKL062W	Cytosol	 Nucleus				
+YKL063C	Golgiapparatus					
+YKL064W	Vacuole					
+YKL065C	Endoplasmicreticulum	 Nucleus				
+YKL067W	Cytosol	 Mitochondrion				
+YKL068W	Nucleus					
+YKL069W	Nucleus					
+YKL070W	Mitochondrion					
+YKL072W						
+YKL073W	Endoplasmicreticulum					
+YKL074C	Nucleus					
+YKL075C						
+YKL076C						
+YKL077W	Vacuole					
+YKL078W	Nucleus					
+YKL079W	Cytoskeleton					
+YKL080W	Vacuole					
+YKL081W	Mitochondrion					
+YKL082C	Nucleus					
+YKL084W	Mitochondrion					
+YKL085W	Mitochondrion					
+YKL086W	Nucleus					
+YKL087C	Mitochondrion					
+YKL088W						
+YKL089W	Nucleus					
+YKL090W						
+YKL092C	Plasmamembrane					
+YKL093W	Mitochondrion					
+YKL095W	Nucleus					
+YKL098W						
+YKL099C	Nucleus					
+YKL101W	Cytoskeleton					
+YKL102C						
+YKL103C	Vacuole					
+YKL104C						
+YKL105C	Plasmamembrane					
+YKL106W	Mitochondrion					
+YKL107W						
+YKL108W	Nucleus					
+YKL109W	Nucleus					
+YKL110C	Nucleus					
+YKL111C						
+YKL112W	Nucleus					
+YKL113C	Cytosol	 Nucleus	 Mitochondrion			
+YKL114C	Nucleus	 Mitochondrion				
+YKL116C						
+YKL117W	Nucleus					
+YKL119C	Nucleus	 Endoplasmicreticulum				
+YKL120W	Mitochondrion					
+YKL122C	Nucleus	 Endoplasmicreticulum				
+YKL124W	Vacuole	 Endosome				
+YKL125W	Nucleus					
+YKL126W	Plasmamembrane	 Cytosol				
+YKL127W	Cytosol					
+YKL129C	Cytoskeleton					
+YKL130C	Nucleus					
+YKL133C						
+YKL134C	Mitochondrion					
+YKL135C	Golgiapparatus	 Plasmamembrane				
+YKL137W	Mitochondrion					
+YKL138C	Mitochondrion					
+YKL139W	Nucleus					
+YKL140W						
+YKL141W	Mitochondrion					
+YKL142W						
+YKL143W	Endosome	 Nucleus				
+YKL144C	Nucleus					
+YKL145W	Nucleus					
+YKL146W	Vacuole					
+YKL147C						
+YKL148C	Mitochondrion					
+YKL149C	Nucleus					
+YKL150W	Mitochondrion					
+YKL152C	Cytosol	 Mitochondrion				
+YKL153W						
+YKL154W	Endoplasmicreticulum	 Nucleus				
+YKL155C	Mitochondrion					
+YKL157W	Mitochondrion	 Extracellularspace				
+YKL159C						
+YKL160W	Nucleus					
+YKL161C						
+YKL163W	Extracellular space					
+YKL164C	Extracellular space					
+YKL165C	Endoplasmicreticulum	 Vacuole	 Golgiapparatus	 Nucleus		
+YKL166C	Nucleus					
+YKL167C	Mitochondrion					
+YKL168C						
+YKL170W	Mitochondrion					
+YKL171W						
+YKL172W	Nucleus					
+YKL173W	Nucleus					
+YKL174C	Golgiapparatus					
+YKL175W	Vacuole					
+YKL176C						
+YKL177W						
+YKL178C	Plasmamembrane					
+YKL179C	Golgiapparatus					
+YKL180W	Cytosol					
+YKL181W						
+YKL182W	Mitochondrion	 Cytosol				
+YKL183W	Nucleus					
+YKL185W	Nucleus					
+YKL186C	Nucleus					
+YKL188C	Peroxisome					
+YKL189W						
+YKL190W						
+YKL191W						
+YKL192C	Mitochondrion					
+YKL193C	Nucleus					
+YKL194C	Mitochondrion					
+YKL195W	Mitochondrion					
+YKL196C	Golgiapparatus	 Mitochondrion	 Plasmamembrane	 Endosome	 Vacuole	
+YKL197C	Peroxisome					
+YKL198C						
+YKL201C						
+YKL202W						
+YKL203C	Plasmamembrane	 Vacuole	 Mitochondrion			
+YKL204W						
+YKL205W	Nucleus	 Mitochondrion				
+YKL206C	Cytosol					
+YKL208W	Mitochondrion					
+YKL209C	Golgiapparatus	 Plasmamembrane				
+YKL210W	Nucleus					
+YKL211C						
+YKL212W	Nucleus	 Mitochondrion	 Golgiapparatus	 Endoplasmicreticulum		
+YKL213C	Nucleus					
+YKL214C	Nucleus					
+YKL215C						
+YKL216W						
+YKL217W	Mitochondrion	 Plasmamembrane				
+YKL218C						
+YKL219W						
+YKL220C	Plasmamembrane					
+YKL221W						
+YKL222C	Nucleus	 Cytoskeleton				
+YKL224C						
+YKR001C	Peroxisome	 Vacuole	 Endosome	 Cytoskeleton	 Mitochondrion	
+YKR002W	Nucleus					
+YKR005C	Mitochondrion					
+YKR006C	Mitochondrion					
+YKR007W	Endosome	 Vacuole				
+YKR008W	Nucleus					
+YKR009C	Peroxisome					
+YKR010C	Nucleus	 Mitochondrion				
+YKR011C	Nucleus					
+YKR014C	Endosome	 Endoplasmicreticulum	 Plasmamembrane			
+YKR016W	Mitochondrion					
+YKR017C						
+YKR018C	Nucleus	 Mitochondrion				
+YKR020W	Endosome	 Golgiapparatus				
+YKR021W	Endosome					
+YKR022C	Nucleus	 Endoplasmicreticulum				
+YKR023W	Nucleus	 Mitochondrion				
+YKR024C	Nucleus					
+YKR025W	Nucleus					
+YKR026C						
+YKR027W	Mitochondrion	 Golgiapparatus				
+YKR028W						
+YKR029C	Nucleus					
+YKR030W	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YKR031C	Endosome	 Nucleus				
+YKR032W						
+YKR034W	Nucleus					
+YKR035C						
+YKR036C	Mitochondrion					
+YKR037C	Nucleus	 Cytoskeleton				
+YKR038C	Nucleus					
+YKR039W	Golgiapparatus	 Vacuole	 Endosome	 Plasmamembrane		
+YKR040C						
+YKR043C	Nucleus					
+YKR044W	Nucleus					
+YKR046C						
+YKR048C	Nucleus					
+YKR049C	Mitochondrion					
+YKR050W	Plasmamembrane					
+YKR051W						
+YKR052C	Mitochondrion					
+YKR053C	Nucleus	 Endoplasmicreticulum				
+YKR054C	Cytoskeleton					
+YKR055W	Plasmamembrane					
+YKR058W						
+YKR060W	Nucleus					
+YKR061W	Golgiapparatus					
+YKR062W	Nucleus					
+YKR063C	Nucleus	 Mitochondrion				
+YKR064W	Mitochondrion	 Nucleus				
+YKR065C	Mitochondrion					
+YKR066C	Mitochondrion					
+YKR067W	Endoplasmicreticulum					
+YKR068C	Endoplasmicreticulum	 Golgiapparatus				
+YKR069W						
+YKR070W	Mitochondrion					
+YKR071C	Cytosol	 Mitochondrion				
+YKR072C	Nucleus					
+YKR073C						
+YKR074W						
+YKR075C	Nucleus					
+YKR077W	Nucleus					
+YKR078W						
+YKR079C	Mitochondrion	 Nucleus				
+YKR080W	Cytosol	 Nucleus				
+YKR081C	Nucleus					
+YKR082W	Cytosol	 Nucleus				
+YKR083C	Cytoskeleton	 Nucleus				
+YKR084C						
+YKR085C	Mitochondrion					
+YKR086W	Nucleus					
+YKR087C	Mitochondrion					
+YKR088C	Golgiapparatus					
+YKR089C						
+YKR090W						
+YKR091W						
+YKR092C	Nucleus					
+YKR093W	Plasmamembrane					
+YKR095W	Nucleus					
+YKR095W-A	Nucleus					
+YKR096W	Nucleus					
+YKR099W	Nucleus					
+YKR100C	Plasmamembrane					
+YKR101W	Nucleus					
+YKR105C	Plasmamembrane	 Vacuole				
+YKR106W	Plasmamembrane	 Vacuole				
+YLL001W	Mitochondrion	 Peroxisome				
+YLL002W	Nucleus					
+YLL003W	Cytoskeleton					
+YLL004W	Nucleus					
+YLL005C						
+YLL006W	Mitochondrion	 Nucleus	 Endoplasmicreticulum			
+YLL008W	Nucleus					
+YLL009C	Mitochondrion	 Cytosol				
+YLL010C	Plasmamembrane					
+YLL011W	Nucleus					
+YLL012W						
+YLL013C	Mitochondrion					
+YLL014W	Nucleus	 Endoplasmicreticulum				
+YLL015W	Vacuole					
+YLL018C	Nucleus					
+YLL019C	Nucleus					
+YLL020C						
+YLL021W						
+YLL022C	Nucleus					
+YLL023C	Nucleus	 Endoplasmicreticulum				
+YLL024C	Mitochondrion	 Extracellularspace	 Cytosol	 Vacuole	 Plasmamembrane	
+YLL026W	Cytosol	 Nucleus				
+YLL027W	Mitochondrion					
+YLL028W	Plasmamembrane	 Vacuole				
+YLL029W	Cytosol					
+YLL030C						
+YLL031C	Nucleus	 Endoplasmicreticulum				
+YLL032C						
+YLL033W						
+YLL034C	Nucleus					
+YLL036C	Mitochondrion	 Nucleus	 Cytosol			
+YLL037W						
+YLL038C	Cytoskeleton					
+YLL040C	Golgiapparatus	 Mitochondrion				
+YLL041C	Mitochondrion					
+YLL042C						
+YLL043W	Vacuole	 Plasmamembrane				
+YLL046C						
+YLL047W						
+YLL048C	Vacuole					
+YLL049W	Cytoskeleton					
+YLL050C	Plasmamembrane	 Cytoskeleton	 Nucleus			
+YLL051C	Vacuole					
+YLL054C	Nucleus					
+YLL056C						
+YLL059C						
+YLL060C	Mitochondrion					
+YLL061W	Endoplasmicreticulum	 Plasmamembrane				
+YLL062C						
+YLL065W						
+YLL067W-A						
+YLR001C	Vacuole	 Mitochondrion				
+YLR002C	Nucleus					
+YLR003C	Nucleus					
+YLR004C	Nucleus	 Endoplasmicreticulum	 Plasmamembrane			
+YLR005W	Nucleus					
+YLR006C						
+YLR007W	Nucleus					
+YLR008C	Mitochondrion					
+YLR009W	Nucleus					
+YLR010C	Nucleus					
+YLR011W	Cytosol	 Nucleus				
+YLR012C						
+YLR014C	Nucleus					
+YLR015W	Nucleus					
+YLR016C	Nucleus					
+YLR017W	Nucleus					
+YLR018C	Nucleus	 Endoplasmicreticulum				
+YLR019W	Plasmamembrane					
+YLR021W						
+YLR024C						
+YLR025W	Endosome					
+YLR026C	Golgiapparatus					
+YLR027C	Cytosol	 Peroxisome				
+YLR028C	Cytosol					
+YLR030W						
+YLR031W						
+YLR032W	Nucleus					
+YLR033W	Nucleus					
+YLR034C	Nucleus	 Endoplasmicreticulum	 Vacuole			
+YLR035C	Nucleus					
+YLR036C						
+YLR037C	Extracellular space					
+YLR038C	Mitochondrion					
+YLR039C	Nucleus	 Golgiapparatus				
+YLR040C	Extracellular space					
+YLR042C	Extracellular space					
+YLR044C	Nucleus	 Cytosol				
+YLR045C	Cytoskeleton	 Nucleus				
+YLR046C						
+YLR049C						
+YLR050C	Endoplasmicreticulum	 Nucleus				
+YLR051C	Nucleus					
+YLR052W	Nucleus					
+YLR053C						
+YLR054C						
+YLR055C	Nucleus					
+YLR056W	Nucleus	 Endoplasmicreticulum				
+YLR057W	Endoplasmicreticulum	 Nucleus				
+YLR058C	Plasmamembrane					
+YLR059C	Mitochondrion					
+YLR060W						
+YLR063W	Nucleus					
+YLR064W	Endoplasmicreticulum	 Nucleus				
+YLR065C						
+YLR066W	Nucleus	 Endoplasmicreticulum				
+YLR067C	Mitochondrion					
+YLR068W	Nucleus					
+YLR070C						
+YLR071C	Nucleus					
+YLR072W						
+YLR073C	Endosome					
+YLR074C	Endoplasmicreticulum	 Nucleus				
+YLR075W	Cytosol					
+YLR076C						
+YLR077W	Mitochondrion					
+YLR078C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YLR079W	Nucleus					
+YLR080W	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YLR081W	Plasmamembrane					
+YLR082C	Nucleus					
+YLR083C	Endosome	 Vacuole				
+YLR085C	Nucleus					
+YLR086W	Nucleus					
+YLR087C	Mitochondrion					
+YLR088W	Endoplasmicreticulum	 Nucleus				
+YLR090W	Mitochondrion	 Nucleus				
+YLR092W	Plasmamembrane					
+YLR093C	Vacuole					
+YLR094C	Nucleus					
+YLR095C	Nucleus					
+YLR096W	Plasmamembrane					
+YLR097C						
+YLR098C	Nucleus					
+YLR099C						
+YLR100W	Mitochondrion	 Nucleus	 Endoplasmicreticulum			
+YLR102C	Nucleus					
+YLR103C	Nucleus					
+YLR104W						
+YLR105C	Mitochondrion	 Nucleus				
+YLR106C	Mitochondrion	 Nucleus				
+YLR108C	Nucleus					
+YLR109W	Plasmamembrane					
+YLR110C	Extracellular space					
+YLR112W						
+YLR113W	Nucleus					
+YLR114C						
+YLR115W	Nucleus					
+YLR116W	Nucleus	 Cytosol				
+YLR117C	Nucleus					
+YLR118C	Nucleus					
+YLR119W	Endosome					
+YLR120C	Plasmamembrane					
+YLR121C	Plasmamembrane					
+YLR123C						
+YLR124W						
+YLR125W						
+YLR126C	Nucleus					
+YLR127C	Nucleus					
+YLR128W						
+YLR129W	Nucleus					
+YLR130C	Plasmamembrane					
+YLR131C	Nucleus	 Cytosol				
+YLR132C	Mitochondrion	 Nucleus				
+YLR133W						
+YLR134W	Nucleus					
+YLR135W	Nucleus					
+YLR136C	Nucleus					
+YLR137W						
+YLR138W	Plasmamembrane					
+YLR140W						
+YLR141W	Nucleus					
+YLR142W	Mitochondrion					
+YLR143W						
+YLR144C						
+YLR145W	Nucleus					
+YLR146C						
+YLR147C	Nucleus					
+YLR148W	Vacuole	 Endosome				
+YLR149C						
+YLR150W	Nucleus					
+YLR151C	Peroxisome					
+YLR152C						
+YLR153C	Nucleus	 Cytosol				
+YLR154C	Nucleus					
+YLR158C	Extracellular space					
+YLR163C	Mitochondrion					
+YLR164W	Mitochondrion					
+YLR166C						
+YLR167W	Nucleus	 Mitochondrion	 Cytosol			
+YLR168C	Mitochondrion					
+YLR170C	Golgiapparatus					
+YLR171W						
+YLR172C						
+YLR173W	Vacuole					
+YLR174W	Cytosol					
+YLR175W	Nucleus	 Cytoskeleton				
+YLR176C	Nucleus					
+YLR177W						
+YLR178C	Vacuole					
+YLR180W						
+YLR181C	Endosome					
+YLR182W	Nucleus					
+YLR183C	Nucleus	 Mitochondrion				
+YLR185W	Cytosol					
+YLR186W	Cytoskeleton	 Nucleus				
+YLR187W	Plasmamembrane					
+YLR189C						
+YLR190W	Mitochondrion					
+YLR191W	Peroxisome					
+YLR192C						
+YLR193C	Mitochondrion					
+YLR194C	Plasmamembrane					
+YLR196W	Nucleus					
+YLR197W	Nucleus					
+YLR198C						
+YLR199C						
+YLR200W	Nucleus	 Cytosol				
+YLR201C	Mitochondrion					
+YLR202C						
+YLR203C	Mitochondrion					
+YLR204W	Mitochondrion					
+YLR205C	Endoplasmicreticulum	 Nucleus				
+YLR206W	Cytoskeleton					
+YLR207W	Endoplasmicreticulum	 Nucleus				
+YLR208W	Vacuole	 Endoplasmicreticulum	 Nucleus	 Golgiapparatus		
+YLR209C						
+YLR210W	Nucleus					
+YLR211C	Cytosol					
+YLR212C	Cytoskeleton					
+YLR213C						
+YLR214W	Plasmamembrane					
+YLR215C						
+YLR216C						
+YLR217W						
+YLR218C	Nucleus	 Mitochondrion				
+YLR219W	Plasmamembrane					
+YLR220W	Golgiapparatus	 Vacuole				
+YLR221C	Nucleus					
+YLR222C	Nucleus					
+YLR223C	Nucleus					
+YLR224W						
+YLR225C						
+YLR226W	Nucleus					
+YLR227C	Cytoskeleton					
+YLR228C	Nucleus					
+YLR229C	Nucleus	 Plasmamembrane	 Vacuole	 Cytoskeleton		
+YLR231C	Nucleus					
+YLR233C	Nucleus					
+YLR234W	Nucleus					
+YLR237W	Plasmamembrane					
+YLR238W	Endoplasmicreticulum					
+YLR239C	Mitochondrion					
+YLR240W	Golgiapparatus	 Nucleus	 Peroxisome	 Endosome	 Cytosol	 Vacuole
+YLR241W	Vacuole					
+YLR242C	Endoplasmicreticulum	 Nucleus	 Golgiapparatus			
+YLR243W						
+YLR245C	Nucleus					
+YLR246W	Nucleus	 Endoplasmicreticulum				
+YLR247C	Nucleus	 Mitochondrion				
+YLR248W						
+YLR249W	Cytosol					
+YLR250W						
+YLR251W	Mitochondrion					
+YLR252W						
+YLR253W	Mitochondrion					
+YLR254C	Nucleus	 Cytoskeleton				
+YLR255C						
+YLR256W-A	Nucleus					
+YLR257W						
+YLR258W	Nucleus					
+YLR259C	Mitochondrion					
+YLR261C						
+YLR262C	Cytosol	 Plasmamembrane	 Golgiapparatus			
+YLR263W	Nucleus					
+YLR264W	Cytosol					
+YLR265C	Nucleus					
+YLR266C	Nucleus					
+YLR267W						
+YLR268W	Endoplasmicreticulum	 Golgiapparatus	 Nucleus			
+YLR269C						
+YLR270W	Nucleus	 Mitochondrion				
+YLR271W	Nucleus					
+YLR273C						
+YLR274W	Nucleus					
+YLR275W	Nucleus					
+YLR276C	Nucleus					
+YLR277C	Nucleus					
+YLR278C	Nucleus					
+YLR281C	Mitochondrion					
+YLR283W	Mitochondrion					
+YLR284C	Peroxisome					
+YLR285W						
+YLR287C						
+YLR288C	Nucleus					
+YLR289W	Mitochondrion					
+YLR290C	Mitochondrion					
+YLR291C	Mitochondrion					
+YLR292C	Endoplasmicreticulum	 Nucleus				
+YLR293C	Nucleus					
+YLR294C						
+YLR295C	Mitochondrion					
+YLR297W	Nucleus	 Vacuole				
+YLR298C	Nucleus					
+YLR299W	Vacuole					
+YLR300W	Extracellular space					
+YLR301W	Endoplasmicreticulum	 Nucleus				
+YLR303W	Plasmamembrane					
+YLR304C	Cytosol	 Mitochondrion				
+YLR305C	Mitochondrion	 Plasmamembrane				
+YLR306W						
+YLR308W						
+YLR309C	Cytosol	 Golgiapparatus				
+YLR310C	Nucleus	 Cytosol	 Endoplasmicreticulum	 Plasmamembrane		
+YLR311C						
+YLR312C						
+YLR312W-A	Mitochondrion					
+YLR313C	Cytoskeleton					
+YLR314C	Cytoskeleton					
+YLR315W	Nucleus					
+YLR316C	Nucleus					
+YLR317W						
+YLR318W	Nucleus					
+YLR319C	Cytoskeleton					
+YLR320W	Nucleus					
+YLR321C	Nucleus					
+YLR322W						
+YLR323C	Nucleus					
+YLR324W	Peroxisome					
+YLR325C	Cytosol					
+YLR326W						
+YLR327C	Nucleus	 Mitochondrion				
+YLR328W	Nucleus					
+YLR329W	Nucleus					
+YLR330W	Golgiapparatus					
+YLR331C						
+YLR332W	Plasmamembrane					
+YLR333C	Cytosol					
+YLR334C						
+YLR335W	Mitochondrion	 Nucleus				
+YLR336C	Nucleus					
+YLR337C	Cytoskeleton					
+YLR338W						
+YLR339C						
+YLR340W	Cytosol					
+YLR342W	Mitochondrion	 Plasmamembrane	 Cytoskeleton			
+YLR343W	Plasmamembrane					
+YLR344W	Cytosol					
+YLR345W						
+YLR346C	Mitochondrion					
+YLR347C	Nucleus					
+YLR348C	Mitochondrion					
+YLR349W						
+YLR350W	Nucleus	 Endoplasmicreticulum				
+YLR351C	Mitochondrion					
+YLR352W						
+YLR353W	Plasmamembrane					
+YLR354C	Nucleus					
+YLR355C	Mitochondrion					
+YLR356W	Mitochondrion					
+YLR357W	Nucleus					
+YLR358C						
+YLR359W						
+YLR361C						
+YLR362W						
+YLR363C	Nucleus					
+YLR363W-A	Nucleus					
+YLR365W						
+YLR366W						
+YLR368W	Mitochondrion					
+YLR369W	Mitochondrion					
+YLR370C	Cytoskeleton	 Mitochondrion				
+YLR371W						
+YLR372W	Endoplasmicreticulum	 Nucleus				
+YLR373C	Plasmamembrane	 Nucleus				
+YLR374C						
+YLR376C	Nucleus					
+YLR377C	Cytosol					
+YLR378C	Nucleus	 Endoplasmicreticulum				
+YLR379W						
+YLR381W	Nucleus					
+YLR383W	Nucleus	 Mitochondrion				
+YLR384C	Nucleus					
+YLR385C	Nucleus					
+YLR386W	Vacuole					
+YLR387C						
+YLR388W	Cytosol					
+YLR389C						
+YLR390W	Mitochondrion					
+YLR390W-A	Extracellular space	 Mitochondrion				
+YLR392C						
+YLR393W	Mitochondrion					
+YLR394W	Nucleus					
+YLR395C	Mitochondrion					
+YLR396C	Cytosol	 Vacuole	 Endosome			
+YLR397C						
+YLR398C						
+YLR399C	Nucleus					
+YLR401C	Nucleus					
+YLR403W	Nucleus					
+YLR406C	Cytosol					
+YLR409C	Nucleus					
+YLR410W	Cytoskeleton					
+YLR410W-B	Nucleus					
+YLR411W	Plasmamembrane					
+YLR412W	Cytoskeleton					
+YLR413W	Plasmamembrane					
+YLR415C	Mitochondrion					
+YLR416C						
+YLR417W	Endosome					
+YLR418C	Nucleus					
+YLR420W	Nucleus					
+YLR421C	Cytosol	 Nucleus				
+YLR422W						
+YLR423C						
+YLR424W	Mitochondrion	 Nucleus				
+YLR425W						
+YLR426W	Mitochondrion					
+YLR427W						
+YLR428C						
+YLR429W	Cytoskeleton					
+YLR430W	Nucleus					
+YLR432W	Plasmamembrane					
+YLR433C						
+YLR434C						
+YLR435W	Nucleus					
+YLR436C						
+YLR437C	Nucleus					
+YLR438C-A	Nucleus					
+YLR438W	Nucleus	 Cytosol				
+YLR439W	Mitochondrion					
+YLR440C	Endoplasmicreticulum	 Nucleus				
+YLR441C	Cytosol					
+YLR442C	Nucleus	 Mitochondrion				
+YLR443W						
+YLR446W						
+YLR447C	Vacuole					
+YLR448W	Cytosol					
+YLR449W	Nucleus					
+YLR450W	Endoplasmicreticulum	 Nucleus				
+YLR451W	Nucleus					
+YLR452C	Plasmamembrane					
+YLR453C	Nucleus					
+YLR454W	Mitochondrion					
+YLR455W	Cytosol	 Nucleus				
+YLR456W	Nucleus					
+YLR457C	Cytoskeleton	 Nucleus				
+YLR459W	Endoplasmicreticulum	 Nucleus				
+YLR460C						
+YLR461W						
+YLR462W						
+YLR465C						
+YLR466W	Nucleus					
+YML001W	Mitochondrion	 Vacuole				
+YML006C	Plasmamembrane					
+YML007W	Nucleus					
+YML008C	Endoplasmicreticulum	 Mitochondrion				
+YML009C	Mitochondrion					
+YML010W	Mitochondrion	 Nucleus				
+YML011C	Nucleus					
+YML012W	Endoplasmicreticulum	 Nucleus	 Golgiapparatus			
+YML013W	Nucleus	 Mitochondrion	 Endoplasmicreticulum	 Plasmamembrane		
+YML014W	Nucleus					
+YML015C	Nucleus					
+YML016C	Plasmamembrane	 Nucleus				
+YML018C	Vacuole					
+YML019W	Endoplasmicreticulum	 Nucleus				
+YML020W						
+YML021C	Mitochondrion	 Nucleus				
+YML022W	Nucleus					
+YML023C	Nucleus					
+YML025C	Mitochondrion					
+YML027W	Nucleus					
+YML028W	Cytosol					
+YML029W	Nucleus	 Endoplasmicreticulum				
+YML030W	Mitochondrion					
+YML031W	Cytoskeleton	 Nucleus				
+YML032C	Nucleus					
+YML034W	Nucleus					
+YML035C						
+YML036W	Nucleus					
+YML037C						
+YML038C	Golgiapparatus					
+YML041C	Nucleus					
+YML042W	Peroxisome	 Mitochondrion				
+YML043C	Nucleus					
+YML046W	Nucleus					
+YML048W	Nucleus	 Mitochondrion	 Endoplasmicreticulum			
+YML049C	Nucleus					
+YML051W	Nucleus					
+YML052W	Mitochondrion	 Plasmamembrane				
+YML053C	Nucleus					
+YML054C	Mitochondrion					
+YML055W	Endoplasmicreticulum	 Nucleus				
+YML056C						
+YML057W						
+YML058W	Nucleus					
+YML059C	Endoplasmicreticulum	 Nucleus				
+YML060W	Mitochondrion	 Nucleus				
+YML061C	Nucleus	 Mitochondrion				
+YML062C	Nucleus					
+YML064C	Cytoskeleton					
+YML065W	Nucleus					
+YML067C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YML068W						
+YML069W	Nucleus					
+YML070W						
+YML071C	Golgiapparatus					
+YML072C	Endoplasmicreticulum	 Mitochondrion				
+YML074C	Nucleus					
+YML075C	Nucleus	 Endoplasmicreticulum				
+YML077W	Golgiapparatus	 Endoplasmicreticulum				
+YML078W	Mitochondrion					
+YML079W	Nucleus					
+YML081C-A	Mitochondrion					
+YML082W	Nucleus					
+YML085C	Nucleus	 Cytoskeleton				
+YML088W	Nucleus					
+YML089C						
+YML091C	Mitochondrion	 Nucleus				
+YML092C	Nucleus	 Endoplasmicreticulum	 Cytosol			
+YML093W	Nucleus					
+YML094C-A						
+YML094W	Cytosol					
+YML095C	Nucleus					
+YML097C	Cytosol					
+YML098W	Nucleus					
+YML099C	Nucleus					
+YML100W						
+YML101C	Endoplasmicreticulum					
+YML102W	Nucleus	 Cytosol				
+YML103C	Nucleus					
+YML104C	Cytoskeleton					
+YML105C	Endoplasmicreticulum					
+YML106W	Nucleus					
+YML107C	Nucleus					
+YML108W	Nucleus					
+YML109W	Nucleus					
+YML110C	Mitochondrion					
+YML111W						
+YML112W	Nucleus					
+YML114C	Nucleus					
+YML115C	Endoplasmicreticulum	 Golgiapparatus	 Nucleus			
+YML116W	Vacuole	 Plasmamembrane				
+YML117W						
+YML119W						
+YML120C	Mitochondrion					
+YML121W	Endosome	 Vacuole	 Nucleus			
+YML123C	Plasmamembrane					
+YML124C	Cytoskeleton	 Nucleus				
+YML125C	Nucleus	 Endoplasmicreticulum	 Plasmamembrane			
+YML126C	Nucleus					
+YML127W	Nucleus					
+YML129C	Mitochondrion					
+YML130C	Nucleus	 Endoplasmicreticulum				
+YML131W						
+YML133C	Mitochondrion					
+YMR001C	Cytoskeleton	 Nucleus				
+YMR002W	Mitochondrion	 Nucleus				
+YMR003W	Mitochondrion					
+YMR004W	Nucleus					
+YMR005W	Nucleus					
+YMR008C	Plasmamembrane	 Endoplasmicreticulum				
+YMR009W	Nucleus					
+YMR010W						
+YMR011W	Plasmamembrane					
+YMR012W						
+YMR013C	Nucleus	 Endoplasmicreticulum				
+YMR014W	Nucleus					
+YMR017W	Plasmamembrane					
+YMR018W	Cytosol	 Peroxisome				
+YMR019W	Nucleus					
+YMR020W						
+YMR021C	Nucleus					
+YMR022W	Nucleus	 Endoplasmicreticulum				
+YMR023C	Mitochondrion					
+YMR024W	Mitochondrion					
+YMR025W	Nucleus					
+YMR026C	Peroxisome					
+YMR028W	Cytosol					
+YMR029C	Endoplasmicreticulum					
+YMR030W	Nucleus	 Mitochondrion				
+YMR031C	Plasmamembrane	 Mitochondrion				
+YMR031W-A						
+YMR032W	Cytoskeleton					
+YMR033W	Nucleus					
+YMR035W	Mitochondrion					
+YMR036C	Nucleus					
+YMR038C	Mitochondrion	 Nucleus	 Cytosol			
+YMR039C	Nucleus					
+YMR041C						
+YMR042W	Nucleus					
+YMR043W	Cytosol	 Nucleus				
+YMR044W	Nucleus					
+YMR045C	Nucleus					
+YMR047C	Nucleus					
+YMR048W	Nucleus					
+YMR049C	Nucleus					
+YMR052W	Golgiapparatus	 Endoplasmicreticulum				
+YMR053C	Nucleus					
+YMR054W	Vacuole	 Endosome	 Golgiapparatus			
+YMR055C	Cytoskeleton					
+YMR056C	Mitochondrion					
+YMR057C						
+YMR058W	Plasmamembrane					
+YMR059W	Mitochondrion	 Nucleus				
+YMR061W	Mitochondrion	 Nucleus	 Cytosol			
+YMR063W	Plasmamembrane					
+YMR064W	Mitochondrion					
+YMR065W	Endoplasmicreticulum	 Nucleus	 Mitochondrion			
+YMR066W	Mitochondrion					
+YMR067C	Nucleus					
+YMR068W	Vacuole	 Plasmamembrane				
+YMR069W	Nucleus					
+YMR071C	Golgiapparatus					
+YMR072W	Nucleus	 Mitochondrion				
+YMR074C	Nucleus					
+YMR075C-A						
+YMR075W	Nucleus					
+YMR076C	Nucleus	 Cytosol				
+YMR077C	Vacuole	 Endosome				
+YMR078C	Mitochondrion	 Nucleus				
+YMR079W	Cytosol	 Golgiapparatus				
+YMR080C	Nucleus					
+YMR083W	Mitochondrion					
+YMR086W	Plasmamembrane					
+YMR087W						
+YMR088C	Vacuole					
+YMR089C	Mitochondrion					
+YMR090W						
+YMR091C	Nucleus					
+YMR092C	Nucleus	 Cytoskeleton				
+YMR093W	Nucleus					
+YMR094W	Nucleus					
+YMR095C						
+YMR096W						
+YMR097C	Mitochondrion					
+YMR100W						
+YMR101C						
+YMR102C						
+YMR103C						
+YMR104C	Nucleus					
+YMR105C	Cytosol					
+YMR106C	Nucleus					
+YMR108W	Mitochondrion					
+YMR109W	Cytoskeleton					
+YMR110C	Mitochondrion	 Endosome				
+YMR111C	Nucleus					
+YMR112C	Nucleus					
+YMR114C	Nucleus					
+YMR116C	Cytosol					
+YMR117C	Nucleus					
+YMR118C	Mitochondrion					
+YMR119W	Nucleus					
+YMR120C	Plasmamembrane	 Cytosol				
+YMR123W	Endoplasmicreticulum	 Nucleus				
+YMR124W						
+YMR125W	Nucleus					
+YMR127C	Nucleus					
+YMR128W	Mitochondrion	 Nucleus				
+YMR129W	Mitochondrion	 Nucleus				
+YMR131C	Nucleus					
+YMR132C						
+YMR133W	Nucleus					
+YMR134W	Endoplasmicreticulum	 Nucleus				
+YMR135C	Nucleus					
+YMR137C	Nucleus					
+YMR138W						
+YMR139W						
+YMR140W						
+YMR141C						
+YMR142C	Cytosol					
+YMR144W	Nucleus					
+YMR145C	Mitochondrion					
+YMR146C						
+YMR147W						
+YMR149W	Nucleus	 Endoplasmicreticulum				
+YMR150C	Mitochondrion					
+YMR151W						
+YMR152W	Mitochondrion					
+YMR153W	Nucleus					
+YMR154C						
+YMR155W						
+YMR156C	Nucleus					
+YMR157C	Mitochondrion					
+YMR158W	Mitochondrion					
+YMR159C	Nucleus					
+YMR160W	Vacuole					
+YMR162C	Golgiapparatus					
+YMR163C	Peroxisome					
+YMR165C	Nucleus	 Endoplasmicreticulum	 Vacuole	 Cytosol		
+YMR167W	Nucleus	 Mitochondrion				
+YMR168C	Nucleus					
+YMR171C	Vacuole	 Endosome				
+YMR172W	Nucleus					
+YMR173W						
+YMR176W	Nucleus					
+YMR177W	Mitochondrion					
+YMR178W	Nucleus					
+YMR179W	Nucleus					
+YMR180C	Nucleus					
+YMR181C						
+YMR182C	Cytosol	 Nucleus				
+YMR183C	Endoplasmicreticulum	 Plasmamembrane				
+YMR184W						
+YMR186W	Plasmamembrane	 Mitochondrion				
+YMR187C						
+YMR188C	Mitochondrion					
+YMR189W	Mitochondrion					
+YMR190C	Nucleus					
+YMR192W	Golgiapparatus	 Mitochondrion	 Plasmamembrane			
+YMR193W	Mitochondrion					
+YMR195W	Vacuole					
+YMR196W						
+YMR197C	Endosome	 Golgiapparatus				
+YMR198W	Cytoskeleton	 Nucleus				
+YMR199W	Nucleus					
+YMR200W	Nucleus	 Endoplasmicreticulum				
+YMR201C	Nucleus					
+YMR202W	Nucleus	 Endoplasmicreticulum				
+YMR203W	Mitochondrion					
+YMR204C	Peroxisome					
+YMR205C	Mitochondrion	 Cytosol				
+YMR206W						
+YMR207C	Mitochondrion					
+YMR209C						
+YMR210W						
+YMR211W	Mitochondrion					
+YMR212C	Plasmamembrane	 Mitochondrion				
+YMR213W	Nucleus					
+YMR214W	Endoplasmicreticulum					
+YMR215W	Plasmamembrane	 Extracellularspace				
+YMR216C						
+YMR218C	Endosome	 Golgiapparatus				
+YMR219W	Nucleus					
+YMR221C	Mitochondrion	 Vacuole				
+YMR222C						
+YMR223W	Nucleus					
+YMR224C	Mitochondrion	 Nucleus				
+YMR225C	Mitochondrion					
+YMR226C	Nucleus					
+YMR227C	Nucleus					
+YMR228W	Mitochondrion					
+YMR229C	Nucleus					
+YMR230W	Cytosol					
+YMR231W	Vacuole	 Endosome				
+YMR232W	Nucleus	 Mitochondrion				
+YMR233W	Nucleus					
+YMR234W	Nucleus					
+YMR235C	Cytosol	 Nucleus				
+YMR236W	Nucleus					
+YMR237W	Golgiapparatus					
+YMR238W	Endoplasmicreticulum	 Plasmamembrane				
+YMR239C	Nucleus					
+YMR240C	Nucleus					
+YMR241W	Mitochondrion					
+YMR243C	Mitochondrion	 Vacuole				
+YMR244W						
+YMR246W						
+YMR247C	Nucleus					
+YMR250W						
+YMR251W						
+YMR253C						
+YMR255W	Nucleus					
+YMR257C	Mitochondrion					
+YMR258C	Nucleus					
+YMR260C						
+YMR261C						
+YMR263W	Nucleus					
+YMR264W	Endoplasmicreticulum	 Mitochondrion	 Nucleus			
+YMR265C						
+YMR266W	Vacuole					
+YMR267W	Mitochondrion					
+YMR268C	Nucleus					
+YMR269W	Nucleus					
+YMR270C	Nucleus					
+YMR271C						
+YMR273C						
+YMR274C	Nucleus	 Endoplasmicreticulum				
+YMR275C	Plasmamembrane					
+YMR276W	Nucleus					
+YMR277W	Nucleus	 Cytosol				
+YMR278W	Cytosol	 Nucleus				
+YMR279C						
+YMR280C	Nucleus					
+YMR282C	Mitochondrion					
+YMR284W	Nucleus					
+YMR285C	Nucleus					
+YMR287C	Mitochondrion					
+YMR288W	Nucleus					
+YMR289W						
+YMR290C	Nucleus					
+YMR291W	Nucleus					
+YMR292W	Endoplasmicreticulum	 Golgiapparatus				
+YMR293C	Mitochondrion					
+YMR294W	Cytoskeleton					
+YMR295C						
+YMR296C	Endoplasmicreticulum	 Nucleus				
+YMR297W	Endoplasmicreticulum	 Vacuole				
+YMR298W	Endoplasmicreticulum	 Nucleus				
+YMR299C	Cytoskeleton					
+YMR300C						
+YMR302C	Mitochondrion					
+YMR303C						
+YMR304W	Peroxisome					
+YMR305C	Endoplasmicreticulum	 Extracellularspace				
+YMR306W	Plasmamembrane	 Mitochondrion				
+YMR307W	Plasmamembrane	 Nucleus	 Golgiapparatus	 Mitochondrion	 Extracellularspace	
+YMR308C	Nucleus					
+YMR309C						
+YMR310C	Nucleus					
+YMR311C	Nucleus					
+YMR312W	Nucleus					
+YMR313C						
+YMR314W	Nucleus	 Endoplasmicreticulum	 Cytosol			
+YMR315W	Nucleus					
+YMR316W						
+YMR317W						
+YMR318C						
+YMR319C	Plasmamembrane					
+YMR322C						
+YMR323W	Cytosol					
+YNL001W						
+YNL002C	Nucleus					
+YNL003C	Mitochondrion					
+YNL004W	Nucleus					
+YNL005C	Mitochondrion					
+YNL006W	Golgiapparatus	 Vacuole	 Endosome	 Plasmamembrane		
+YNL007C	Nucleus	 Cytosol				
+YNL008C	Nucleus					
+YNL009W	Mitochondrion	 Peroxisome				
+YNL011C						
+YNL012W	Endoplasmicreticulum	 Nucleus				
+YNL013C						
+YNL014W	Cytosol					
+YNL015W	Vacuole	 Nucleus				
+YNL016W	Nucleus					
+YNL018C						
+YNL019C	Plasmamembrane					
+YNL020C	Cytoskeleton					
+YNL021W	Nucleus					
+YNL023C	Nucleus					
+YNL024C						
+YNL025C	Nucleus					
+YNL027W	Nucleus					
+YNL028W						
+YNL029C	Golgiapparatus					
+YNL030W	Nucleus					
+YNL032W						
+YNL034W						
+YNL035C	Nucleus	 Cytosol				
+YNL036W	Nucleus	 Mitochondrion				
+YNL037C	Mitochondrion					
+YNL038W	Endoplasmicreticulum					
+YNL039W	Nucleus					
+YNL040W						
+YNL041C	Golgiapparatus					
+YNL042W	Nucleus					
+YNL044W	Golgiapparatus	 Endoplasmicreticulum				
+YNL045W	Nucleus					
+YNL046W	Endoplasmicreticulum	 Nucleus				
+YNL047C	Plasmamembrane					
+YNL048W	Endoplasmicreticulum	 Nucleus				
+YNL049C	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YNL050C						
+YNL051W	Golgiapparatus					
+YNL052W	Mitochondrion					
+YNL053W	Cytosol	 Nucleus				
+YNL054W	Vacuole					
+YNL055C	Mitochondrion					
+YNL056W						
+YNL058C	Vacuole					
+YNL061W	Nucleus					
+YNL062C	Nucleus					
+YNL063W	Mitochondrion					
+YNL064C	Cytosol	 Nucleus				
+YNL065W	Plasmamembrane					
+YNL066W	Extracellular space	 Mitochondrion				
+YNL068C	Cytosol	 Nucleus				
+YNL070W	Mitochondrion					
+YNL071W	Mitochondrion					
+YNL072W	Nucleus					
+YNL073W	Mitochondrion					
+YNL074C						
+YNL075W	Nucleus					
+YNL076W	Nucleus					
+YNL077W	Mitochondrion	 Nucleus				
+YNL078W	Nucleus					
+YNL079C	Cytoskeleton					
+YNL081C	Mitochondrion					
+YNL082W	Nucleus					
+YNL084C	Plasmamembrane	 Cytoskeleton	 Endosome			
+YNL085W						
+YNL086W	Cytosol	 Endosome				
+YNL087W	Endoplasmicreticulum	 Plasmamembrane				
+YNL088W	Nucleus	 Mitochondrion				
+YNL090W	Plasmamembrane					
+YNL091W						
+YNL092W						
+YNL093W	Endosome	 Plasmamembrane				
+YNL094W	Cytoskeleton					
+YNL095C						
+YNL096C	Nucleus	 Cytosol				
+YNL097C	Nucleus					
+YNL098C	Mitochondrion	 Nucleus	 Endoplasmicreticulum	 Plasmamembrane		
+YNL099C						
+YNL100W	Mitochondrion					
+YNL101W	Vacuole					
+YNL102W	Mitochondrion	 Nucleus				
+YNL103W	Nucleus					
+YNL104C	Mitochondrion					
+YNL105W						
+YNL106C	Cytoskeleton					
+YNL107W	Nucleus					
+YNL109W						
+YNL110C	Nucleus					
+YNL112W	Nucleus	 Mitochondrion				
+YNL113W	Nucleus					
+YNL116W	Cytoskeleton					
+YNL118C	Nucleus					
+YNL119W	Cytosol					
+YNL121C	Mitochondrion					
+YNL122C	Mitochondrion					
+YNL124W	Nucleus					
+YNL125C	Endoplasmicreticulum	 Mitochondrion	 Nucleus			
+YNL126W	Nucleus	 Cytoskeleton				
+YNL127W	Golgiapparatus	 Endoplasmicreticulum				
+YNL128W						
+YNL129W						
+YNL130C	Endoplasmicreticulum	 Golgiapparatus	 Mitochondrion	 Nucleus		
+YNL131W	Mitochondrion					
+YNL132W	Nucleus					
+YNL133C	Nucleus					
+YNL134C	Nucleus					
+YNL135C	Mitochondrion	 Nucleus				
+YNL136W	Nucleus					
+YNL137C	Mitochondrion					
+YNL138W	Cytoskeleton					
+YNL138W-A	Nucleus					
+YNL139C	Nucleus					
+YNL140C						
+YNL141W	Nucleus	 Cytosol				
+YNL142W	Plasmamembrane					
+YNL144C	Mitochondrion					
+YNL145W	Extracellular space	 Plasmamembrane				
+YNL146W	Nucleus	 Endoplasmicreticulum				
+YNL147W	Nucleus					
+YNL148C	Cytoskeleton	 Nucleus				
+YNL151C	Nucleus					
+YNL152W	Cytoskeleton					
+YNL153C	Cytosol					
+YNL154C	Plasmamembrane					
+YNL155W	Nucleus					
+YNL157W	Nucleus					
+YNL158W	Endoplasmicreticulum	 Nucleus				
+YNL159C	Nucleus					
+YNL160W	Extracellular space					
+YNL161W	Nucleus					
+YNL163C						
+YNL164C	Nucleus	 Cytoskeleton				
+YNL165W						
+YNL166C	Cytoskeleton					
+YNL167C	Cytosol	 Nucleus				
+YNL169C	Mitochondrion					
+YNL171C						
+YNL172W	Cytoskeleton	 Nucleus				
+YNL173C	Nucleus	 Plasmamembrane				
+YNL175C	Nucleus					
+YNL176C	Vacuole					
+YNL178W	Cytosol					
+YNL180C	Nucleus	 Vacuole	 Plasmamembrane			
+YNL181W	Nucleus	 Endoplasmicreticulum				
+YNL182C	Nucleus					
+YNL183C	Plasmamembrane	 Golgiapparatus				
+YNL185C	Mitochondrion					
+YNL186W	Nucleus					
+YNL187W	Nucleus					
+YNL188W	Cytoskeleton					
+YNL189W	Nucleus					
+YNL190W	Extracellular space					
+YNL191W						
+YNL192W	Plasmamembrane					
+YNL193W						
+YNL194C	Plasmamembrane	 Endoplasmicreticulum				
+YNL196C	Nucleus					
+YNL197C						
+YNL199C	Nucleus					
+YNL201C	Nucleus					
+YNL202W	Peroxisome					
+YNL204C						
+YNL205C						
+YNL206C	Nucleus					
+YNL207W	Nucleus	 Cytosol				
+YNL208W	Mitochondrion					
+YNL210W	Nucleus					
+YNL211C	Mitochondrion					
+YNL212W						
+YNL213C	Mitochondrion					
+YNL214W	Peroxisome					
+YNL215W	Nucleus					
+YNL216W	Nucleus	 Cytosol				
+YNL217W	Vacuole					
+YNL218W	Nucleus					
+YNL219C	Endoplasmicreticulum	 Nucleus				
+YNL220W						
+YNL221C	Nucleus					
+YNL222W	Nucleus					
+YNL223W	Nucleus	 Cytosol				
+YNL224C	Nucleus					
+YNL225C	Cytoskeleton					
+YNL226W						
+YNL227C	Cytosol	 Mitochondrion	 Nucleus			
+YNL228W						
+YNL229C	Cytosol					
+YNL230C	Nucleus					
+YNL231C	Endoplasmicreticulum	 Plasmamembrane	 Nucleus			
+YNL232W	Nucleus					
+YNL233W	Cytoskeleton					
+YNL234W						
+YNL235C						
+YNL236W	Nucleus					
+YNL237W						
+YNL238W	Golgiapparatus					
+YNL239W	Mitochondrion					
+YNL241C						
+YNL242W						
+YNL243W	Plasmamembrane	 Cytoskeleton				
+YNL244C						
+YNL245C	Nucleus					
+YNL246W	Cytosol	 Nucleus				
+YNL248C	Nucleus					
+YNL250W	Mitochondrion	 Nucleus				
+YNL251C	Nucleus					
+YNL252C	Mitochondrion					
+YNL253W	Nucleus					
+YNL255C						
+YNL257C	Plasmamembrane					
+YNL258C	Endoplasmicreticulum	 Nucleus				
+YNL259C	Cytosol					
+YNL260C	Nucleus					
+YNL261W	Nucleus					
+YNL262W	Nucleus					
+YNL263C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YNL264C	Cytosol	 Endosome				
+YNL265C	Endosome					
+YNL266W						
+YNL267W	Golgiapparatus	 Nucleus				
+YNL271C	Cytoskeleton	 Plasmamembrane				
+YNL272C	Cytosol					
+YNL273W	Nucleus	 Cytosol				
+YNL275W	Plasmamembrane	 Vacuole				
+YNL276C						
+YNL277W						
+YNL277W-A						
+YNL278W	Nucleus					
+YNL279W	Plasmamembrane					
+YNL280C	Endoplasmicreticulum					
+YNL281W	Nucleus					
+YNL282W	Nucleus	 Cytosol				
+YNL284C	Mitochondrion					
+YNL284C-B	Nucleus					
+YNL285W						
+YNL286W	Nucleus					
+YNL287W	Golgiapparatus	 Endosome				
+YNL288W	Nucleus					
+YNL289W	Nucleus					
+YNL290W	Nucleus	 Cytosol				
+YNL291C	Plasmamembrane	 Endoplasmicreticulum				
+YNL292W	Mitochondrion	 Nucleus				
+YNL293W	Plasmamembrane	 Endosome	 Vacuole	 Cytosol		
+YNL295W						
+YNL298W	Nucleus	 Vacuole				
+YNL300W	Extracellular space					
+YNL301C	Cytosol					
+YNL304W	Endoplasmicreticulum	 Nucleus	 Mitochondrion			
+YNL306W	Mitochondrion					
+YNL307C						
+YNL308C	Nucleus					
+YNL309W	Nucleus					
+YNL311C						
+YNL312W	Nucleus					
+YNL313C	Nucleus					
+YNL314W	Nucleus					
+YNL315C	Mitochondrion					
+YNL316C						
+YNL317W	Nucleus					
+YNL318C	Mitochondrion	 Plasmamembrane				
+YNL319W						
+YNL320W	Mitochondrion					
+YNL321W	Endoplasmicreticulum	 Vacuole	 Nucleus			
+YNL323W	Plasmamembrane	 Endoplasmicreticulum				
+YNL324W						
+YNL326C	Vacuole					
+YNL327W	Extracellular space					
+YNL328C	Mitochondrion					
+YNL329C	Cytosol	 Peroxisome				
+YNL330C	Nucleus					
+YNL331C						
+YNL333W						
+YNL334C						
+YNL336W	Vacuole					
+YNL339C	Nucleus					
+YNR001C	Mitochondrion					
+YNR002C	Plasmamembrane	 Mitochondrion				
+YNR003C	Mitochondrion	 Nucleus				
+YNR004W	Nucleus					
+YNR005C						
+YNR006W	Endosome					
+YNR007C	Cytosol					
+YNR008W	Endoplasmicreticulum	 Nucleus				
+YNR009W	Nucleus					
+YNR010W	Cytosol	 Nucleus				
+YNR011C	Nucleus					
+YNR012W	Nucleus					
+YNR013C	Vacuole					
+YNR015W	Nucleus					
+YNR016C	Endoplasmicreticulum	 Mitochondrion	 Nucleus			
+YNR017W	Mitochondrion					
+YNR018W	Mitochondrion					
+YNR019W	Endoplasmicreticulum	 Nucleus				
+YNR022C	Mitochondrion					
+YNR023W	Cytosol	 Nucleus				
+YNR024W	Cytosol	 Nucleus				
+YNR025C						
+YNR026C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YNR027W	Nucleus					
+YNR028W	Vacuole					
+YNR029C						
+YNR030W	Endoplasmicreticulum	 Nucleus				
+YNR031C	Cytosol					
+YNR032W	Nucleus					
+YNR033W						
+YNR034W	Nucleus					
+YNR035C	Cytoskeleton	 Cytosol				
+YNR036C	Mitochondrion					
+YNR037C	Mitochondrion					
+YNR039C	Nucleus	 Endoplasmicreticulum				
+YNR040W	Mitochondrion					
+YNR041C	Mitochondrion					
+YNR042W						
+YNR043W	Cytosol					
+YNR045W	Mitochondrion					
+YNR046W	Nucleus					
+YNR047W	Plasmamembrane					
+YNR048W	Golgiapparatus					
+YNR049C	Plasmamembrane	 Nucleus				
+YNR050C						
+YNR051C						
+YNR052C	Nucleus					
+YNR053C	Nucleus					
+YNR054C	Nucleus					
+YNR055C	Plasmamembrane	 Mitochondrion				
+YNR056C	Plasmamembrane					
+YNR058W						
+YNR059W						
+YNR060W	Plasmamembrane					
+YNR061C	Vacuole					
+YNR063W	Nucleus					
+YNR064C						
+YNR065C						
+YNR066C						
+YNR067C	Extracellular space					
+YNR068C						
+YNR069C						
+YNR070W	Mitochondrion	 Plasmamembrane				
+YNR071C						
+YNR072W	Plasmamembrane					
+YNR074C	Nucleus	 Mitochondrion	 Plasmamembrane			
+YNR075W	Endoplasmicreticulum	 Nucleus				
+YOL001W	Nucleus					
+YOL002C	Plasmamembrane					
+YOL003C	Nucleus	 Endoplasmicreticulum				
+YOL004W	Nucleus					
+YOL005C	Nucleus					
+YOL006C	Nucleus					
+YOL008W	Mitochondrion					
+YOL009C	Endoplasmicreticulum	 Plasmamembrane	 Nucleus	 Mitochondrion		
+YOL010W	Nucleus					
+YOL011W	Extracellular space	 Plasmamembrane				
+YOL012C	Nucleus					
+YOL013C	Nucleus	 Endoplasmicreticulum				
+YOL014W						
+YOL015W						
+YOL016C						
+YOL017W	Nucleus					
+YOL018C	Golgiapparatus	 Endosome				
+YOL019W	Plasmamembrane	 Vacuole				
+YOL020W	Plasmamembrane					
+YOL021C	Nucleus	 Mitochondrion				
+YOL022C						
+YOL024W						
+YOL028C	Nucleus					
+YOL030W	Extracellular space					
+YOL031C	Endoplasmicreticulum					
+YOL032W	Nucleus					
+YOL033W	Mitochondrion					
+YOL034W	Nucleus					
+YOL035C						
+YOL036W						
+YOL038W	Endoplasmicreticulum	 Cytosol	 Mitochondrion	 Nucleus		
+YOL039W	Cytosol					
+YOL041C	Nucleus					
+YOL042W	Mitochondrion					
+YOL043C	Nucleus					
+YOL044W	Endoplasmicreticulum	 Peroxisome	 Nucleus			
+YOL045W	Mitochondrion					
+YOL046C						
+YOL050C						
+YOL051W	Nucleus					
+YOL052C	Nucleus					
+YOL054W	Nucleus					
+YOL055C	Cytosol					
+YOL056W						
+YOL058W	Cytosol					
+YOL059W	Mitochondrion	 Cytosol				
+YOL061W						
+YOL062C	Plasmamembrane					
+YOL063C						
+YOL064C	Nucleus					
+YOL065C	Nucleus	 Endoplasmicreticulum				
+YOL066C						
+YOL067C	Nucleus					
+YOL068C	Nucleus					
+YOL069W	Cytoskeleton	 Nucleus				
+YOL070C						
+YOL072W	Nucleus					
+YOL073C						
+YOL075C	Vacuole					
+YOL077C	Nucleus					
+YOL078W	Plasmamembrane	 Vacuole				
+YOL080C	Nucleus					
+YOL081W	Plasmamembrane	 Endoplasmicreticulum	 Mitochondrion	 Nucleus		
+YOL082W						
+YOL083W						
+YOL085C						
+YOL086C	Plasmamembrane					
+YOL087C						
+YOL088C	Endoplasmicreticulum					
+YOL089C	Nucleus	 Mitochondrion				
+YOL090W	Nucleus					
+YOL091W	Cytoskeleton					
+YOL093W	Nucleus					
+YOL094C	Nucleus	 Cytosol				
+YOL095C	Mitochondrion					
+YOL097C						
+YOL098C						
+YOL099C						
+YOL100W	Nucleus					
+YOL101C	Nucleus	 Endoplasmicreticulum				
+YOL102C	Nucleus					
+YOL103W	Plasmamembrane					
+YOL103W-B	Nucleus					
+YOL104C	Nucleus					
+YOL105C						
+YOL106W						
+YOL107W	Golgiapparatus					
+YOL108C	Nucleus					
+YOL109W	Mitochondrion	 Plasmamembrane				
+YOL110W	Endoplasmicreticulum	 Nucleus				
+YOL111C	Nucleus	 Cytosol				
+YOL112W						
+YOL113W	Plasmamembrane	 Nucleus				
+YOL115W	Cytosol	 Nucleus				
+YOL116W	Nucleus					
+YOL117W	Nucleus					
+YOL118C						
+YOL122C	Plasmamembrane					
+YOL123W	Nucleus					
+YOL124C						
+YOL126C	Cytosol					
+YOL127W	Cytosol					
+YOL128C						
+YOL129W	Mitochondrion	 Endosome	 Vacuole			
+YOL130W	Plasmamembrane					
+YOL131W						
+YOL132W	Plasmamembrane					
+YOL133W	Nucleus					
+YOL135C	Nucleus					
+YOL136C						
+YOL137W	Golgiapparatus					
+YOL138C	Vacuole					
+YOL139C	Nucleus					
+YOL140W	Mitochondrion					
+YOL142W	Nucleus					
+YOL143C	Nucleus	 Mitochondrion				
+YOL144W	Nucleus					
+YOL145C	Nucleus					
+YOL146W	Nucleus					
+YOL147C	Endoplasmicreticulum	 Peroxisome				
+YOL148C	Nucleus					
+YOL149W	Nucleus					
+YOL150C						
+YOL151W	Nucleus					
+YOL152W	Plasmamembrane					
+YOL154W	Vacuole					
+YOL156W	Plasmamembrane					
+YOL159C						
+YOR001W	Nucleus					
+YOR003W						
+YOR004W	Mitochondrion	 Nucleus				
+YOR005C	Nucleus					
+YOR006C	Nucleus					
+YOR007C	Cytosol					
+YOR008C	Plasmamembrane					
+YOR009W	Extracellular space					
+YOR010C	Extracellular space					
+YOR011W	Plasmamembrane	 Mitochondrion				
+YOR013W						
+YOR014W	Nucleus	 Cytoskeleton				
+YOR016C	Endoplasmicreticulum	 Nucleus				
+YOR017W	Mitochondrion					
+YOR018W	Plasmamembrane					
+YOR020C	Mitochondrion					
+YOR023C	Nucleus					
+YOR025W	Nucleus					
+YOR026W	Nucleus					
+YOR027W						
+YOR028C	Nucleus					
+YOR029W						
+YOR031W						
+YOR032C	Nucleus					
+YOR033C	Nucleus					
+YOR034C	Golgiapparatus	 Vacuole				
+YOR035C						
+YOR036W	Endosome	 Golgiapparatus				
+YOR037W	Mitochondrion					
+YOR038C	Nucleus	 Cytosol				
+YOR039W	Nucleus					
+YOR040W	Mitochondrion					
+YOR042W						
+YOR043W						
+YOR045W	Mitochondrion					
+YOR046C	Nucleus					
+YOR047C	Nucleus	 Plasmamembrane				
+YOR048C	Mitochondrion	 Nucleus				
+YOR049C	Endoplasmicreticulum	 Plasmamembrane				
+YOR050C						
+YOR051C	Nucleus					
+YOR053W						
+YOR054C						
+YOR056C	Endoplasmicreticulum	 Nucleus				
+YOR057W						
+YOR058C	Nucleus	 Cytoskeleton				
+YOR059C						
+YOR060C	Endoplasmicreticulum	 Cytoskeleton	 Nucleus			
+YOR061W	Nucleus					
+YOR062C	Nucleus					
+YOR063W	Cytosol					
+YOR064C	Nucleus					
+YOR065W	Mitochondrion					
+YOR066W	Nucleus					
+YOR067C	Endoplasmicreticulum	 Nucleus				
+YOR068C	Vacuole					
+YOR069W	Golgiapparatus	 Endosome	 Cytosol			
+YOR070C	Mitochondrion	 Golgiapparatus				
+YOR071C	Plasmamembrane					
+YOR072W						
+YOR073W	Nucleus	 Cytoskeleton				
+YOR074C	Nucleus					
+YOR075W	Nucleus	 Endoplasmicreticulum				
+YOR076C						
+YOR078W	Nucleus					
+YOR079C	Golgiapparatus					
+YOR080W	Nucleus					
+YOR081C						
+YOR082C						
+YOR083W	Nucleus					
+YOR084W	Peroxisome					
+YOR085W	Endoplasmicreticulum	 Nucleus				
+YOR086C	Mitochondrion	 Endoplasmicreticulum	 Plasmamembrane			
+YOR087W	Vacuole					
+YOR089C	Mitochondrion	 Endosome				
+YOR090C	Mitochondrion					
+YOR092W	Nucleus	 Endoplasmicreticulum				
+YOR093C	Nucleus					
+YOR095C	Nucleus					
+YOR096W	Cytosol	 Nucleus				
+YOR097C						
+YOR098C	Nucleus					
+YOR099W	Vacuole	 Golgiapparatus				
+YOR100C	Mitochondrion					
+YOR101W	Plasmamembrane	 Nucleus				
+YOR102W						
+YOR103C	Endoplasmicreticulum	 Nucleus				
+YOR104W	Plasmamembrane					
+YOR106W	Vacuole					
+YOR107W	Nucleus	 Plasmamembrane				
+YOR108W	Mitochondrion					
+YOR109W	Cytoskeleton					
+YOR110W	Nucleus					
+YOR111W						
+YOR112W						
+YOR113W	Cytosol	 Nucleus				
+YOR114W						
+YOR115C	Endoplasmicreticulum	 Golgiapparatus				
+YOR116C	Nucleus					
+YOR117W	Nucleus					
+YOR118W						
+YOR119C	Nucleus					
+YOR120W	Nucleus					
+YOR121C						
+YOR122C	Plasmamembrane	 Cytoskeleton	 Cytosol			
+YOR123C	Nucleus					
+YOR124C						
+YOR125C	Mitochondrion					
+YOR127W	Cytoskeleton					
+YOR128C						
+YOR129C	Plasmamembrane	 Nucleus				
+YOR130C	Mitochondrion					
+YOR131C	Nucleus					
+YOR132W	Endosome					
+YOR133W						
+YOR134W						
+YOR136W	Mitochondrion					
+YOR138C	Nucleus					
+YOR140W	Nucleus					
+YOR141C	Nucleus	 Cytoskeleton				
+YOR142W	Mitochondrion					
+YOR142W-A	Nucleus					
+YOR143C						
+YOR144C	Mitochondrion	 Nucleus				
+YOR145C	Nucleus					
+YOR146W						
+YOR147W	Mitochondrion					
+YOR148C	Nucleus					
+YOR150W	Mitochondrion					
+YOR151C	Mitochondrion	 Nucleus				
+YOR153W	Plasmamembrane	 Mitochondrion				
+YOR154W	Nucleus	 Endoplasmicreticulum				
+YOR155C						
+YOR156C	Nucleus					
+YOR157C	Cytosol	 Endoplasmicreticulum	 Nucleus			
+YOR158W	Mitochondrion					
+YOR159C	Nucleus					
+YOR160W	Nucleus					
+YOR161C	Plasmamembrane					
+YOR162C	Nucleus					
+YOR164C	Cytosol					
+YOR165W	Endoplasmicreticulum	 Nucleus				
+YOR167C	Cytosol					
+YOR171C	Nucleus	 Golgiapparatus	 Endosome	 Endoplasmicreticulum	 Plasmamembrane	
+YOR172W	Nucleus					
+YOR173W	Nucleus					
+YOR174W	Nucleus					
+YOR175C	Nucleus	 Endoplasmicreticulum				
+YOR176W	Mitochondrion					
+YOR177C	Cytoskeleton					
+YOR178C						
+YOR179C	Nucleus					
+YOR180C	Peroxisome					
+YOR181W	Cytoskeleton					
+YOR184W						
+YOR185C	Nucleus					
+YOR187W	Mitochondrion					
+YOR188W	Mitochondrion	 Plasmamembrane				
+YOR189W	Nucleus					
+YOR190W	Extracellular space					
+YOR191W	Nucleus	 Mitochondrion				
+YOR192C						
+YOR194C	Nucleus					
+YOR195W	Cytoskeleton	 Nucleus				
+YOR196C	Mitochondrion					
+YOR197W	Nucleus	 Cytosol				
+YOR198C	Endoplasmicreticulum	 Nucleus				
+YOR201C	Mitochondrion					
+YOR202W						
+YOR204W	Nucleus					
+YOR205C	Mitochondrion					
+YOR206W	Nucleus	 Mitochondrion				
+YOR207C	Nucleus					
+YOR208W	Nucleus					
+YOR209C	Nucleus					
+YOR210W	Nucleus					
+YOR211C	Mitochondrion					
+YOR212W	Plasmamembrane					
+YOR213C	Nucleus					
+YOR214C	Extracellular space					
+YOR215C	Mitochondrion					
+YOR217W	Nucleus					
+YOR219C	Vacuole	 Golgiapparatus				
+YOR220W						
+YOR221C	Mitochondrion					
+YOR222W	Mitochondrion					
+YOR224C	Nucleus					
+YOR225W						
+YOR226C	Mitochondrion					
+YOR227W	Mitochondrion					
+YOR229W	Nucleus	 Cytosol				
+YOR230W	Nucleus					
+YOR231W						
+YOR232W	Mitochondrion					
+YOR233W	Cytoskeleton					
+YOR236W	Mitochondrion	 Cytosol				
+YOR239W	Cytoskeleton					
+YOR241W	Mitochondrion					
+YOR242C						
+YOR243C	Nucleus					
+YOR244W	Nucleus					
+YOR245C	Endoplasmicreticulum	 Nucleus				
+YOR246C						
+YOR247W	Extracellular space	 Vacuole				
+YOR249C	Nucleus					
+YOR250C	Nucleus					
+YOR251C	Mitochondrion					
+YOR252W	Nucleus					
+YOR254C	Nucleus	 Mitochondrion	 Endoplasmicreticulum			
+YOR257W	Nucleus	 Cytoskeleton				
+YOR258W	Nucleus					
+YOR259C	Nucleus					
+YOR260W						
+YOR261C	Cytosol					
+YOR262W						
+YOR263C						
+YOR264W	Nucleus					
+YOR265W	Cytoskeleton					
+YOR266W	Mitochondrion					
+YOR267C						
+YOR269W	Cytoskeleton	 Nucleus				
+YOR270C	Vacuole					
+YOR271C	Mitochondrion					
+YOR272W	Nucleus					
+YOR273C	Vacuole	 Plasmamembrane				
+YOR274W	Cytosol	 Mitochondrion	 Nucleus			
+YOR275C	Nucleus					
+YOR276W						
+YOR279C	Nucleus					
+YOR281C						
+YOR282W						
+YOR283W	Nucleus					
+YOR284W						
+YOR285W	Endoplasmicreticulum	 Mitochondrion				
+YOR286W	Mitochondrion					
+YOR288C	Endoplasmicreticulum	 Vacuole				
+YOR289W	Nucleus					
+YOR290C	Nucleus					
+YOR292C	Vacuole					
+YOR293W	Cytosol					
+YOR294W	Nucleus					
+YOR295W	Nucleus					
+YOR297C	Mitochondrion					
+YOR298C-A	Mitochondrion	 Nucleus				
+YOR298W						
+YOR299W	Golgiapparatus					
+YOR300W						
+YOR302W	Cytosol					
+YOR303W						
+YOR304W	Nucleus					
+YOR305W	Mitochondrion					
+YOR307C	Endoplasmicreticulum					
+YOR308C	Nucleus					
+YOR309C						
+YOR310C	Nucleus					
+YOR311C	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YOR312C	Cytosol					
+YOR313C						
+YOR314W						
+YOR315W	Nucleus					
+YOR316C	Vacuole	 Mitochondrion				
+YOR317W	Endoplasmicreticulum	 Plasmamembrane	 Mitochondrion			
+YOR318C						
+YOR319W	Nucleus					
+YOR320C	Vacuole	 Golgiapparatus				
+YOR321W	Nucleus	 Endoplasmicreticulum				
+YOR322C	Plasmamembrane	 Cytosol	 Golgiapparatus			
+YOR323C	Nucleus					
+YOR324C	Endoplasmicreticulum	 Nucleus				
+YOR325W						
+YOR326W	Cytoskeleton					
+YOR327C	Golgiapparatus	 Endosome				
+YOR329C	Cytoskeleton	 Nucleus				
+YOR331C						
+YOR332W	Vacuole					
+YOR333C						
+YOR334W	Mitochondrion					
+YOR335C	Mitochondrion					
+YOR336W	Endoplasmicreticulum					
+YOR338W						
+YOR339C						
+YOR340C	Nucleus					
+YOR341W	Nucleus					
+YOR344C	Nucleus					
+YOR345C						
+YOR346W	Mitochondrion	 Nucleus				
+YOR348C	Plasmamembrane					
+YOR349W						
+YOR350C	Mitochondrion					
+YOR351C	Nucleus					
+YOR352W	Nucleus					
+YOR353C						
+YOR354C	Mitochondrion					
+YOR355W	Nucleus	 Mitochondrion				
+YOR356W	Mitochondrion					
+YOR358W	Nucleus					
+YOR359W	Nucleus	 Cytosol				
+YOR360C	Nucleus					
+YOR361C						
+YOR362C	Endoplasmicreticulum	 Cytosol	 Nucleus			
+YOR363C	Nucleus					
+YOR364W						
+YOR366W						
+YOR367W	Cytoskeleton					
+YOR368W	Nucleus					
+YOR370C	Nucleus					
+YOR371C	Plasmamembrane					
+YOR372C	Nucleus					
+YOR373W	Cytoskeleton	 Nucleus				
+YOR374W	Mitochondrion					
+YOR375C	Nucleus					
+YOR377W						
+YOR378W	Plasmamembrane					
+YOR379C						
+YOR380W	Nucleus					
+YOR381W	Plasmamembrane					
+YOR382W	Extracellular space					
+YOR383C	Extracellular space					
+YOR384W	Mitochondrion	 Plasmamembrane				
+YOR385W						
+YOR386W	Nucleus	 Mitochondrion				
+YOR387C	Cytosol					
+YOR388C	Cytosol					
+YOR389W	Extracellular space					
+YOR390W						
+YOR392W						
+YOR393W	Cytosol					
+YPL001W	Nucleus					
+YPL002C	Endosome					
+YPL003W						
+YPL004C	Plasmamembrane	 Mitochondrion				
+YPL005W	Mitochondrion					
+YPL007C	Nucleus					
+YPL008W	Nucleus					
+YPL009C						
+YPL010W	Golgiapparatus					
+YPL011C	Nucleus					
+YPL012W	Nucleus					
+YPL013C	Mitochondrion					
+YPL014W	Nucleus					
+YPL016W	Nucleus					
+YPL018W	Nucleus					
+YPL019C	Vacuole	 Endoplasmicreticulum				
+YPL020C	Nucleus					
+YPL022W	Nucleus					
+YPL023C						
+YPL024W	Nucleus					
+YPL025C						
+YPL026C	Nucleus					
+YPL027W						
+YPL028W	Nucleus					
+YPL029W	Mitochondrion					
+YPL031C	Nucleus					
+YPL032C						
+YPL034W						
+YPL036W	Plasmamembrane	 Mitochondrion				
+YPL037C	Nucleus					
+YPL038W	Nucleus					
+YPL040C	Mitochondrion					
+YPL042C	Nucleus					
+YPL043W	Nucleus					
+YPL045W	Endosome	 Vacuole				
+YPL046C	Nucleus					
+YPL047W	Nucleus					
+YPL048W	Nucleus					
+YPL049C	Nucleus					
+YPL050C	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YPL051W	Endoplasmicreticulum	 Nucleus	 Golgiapparatus			
+YPL052W						
+YPL053C						
+YPL055C	Nucleus					
+YPL056C	Plasmamembrane					
+YPL057C	Vacuole					
+YPL059W	Mitochondrion					
+YPL060W	Mitochondrion					
+YPL061W	Cytosol	 Mitochondrion				
+YPL063W	Mitochondrion					
+YPL064C	Nucleus					
+YPL065W	Endosome					
+YPL066W						
+YPL067C						
+YPL068C	Nucleus					
+YPL070W	Cytosol					
+YPL071C	Nucleus					
+YPL073C						
+YPL074W						
+YPL075W	Nucleus					
+YPL076W	Endoplasmicreticulum					
+YPL077C						
+YPL078C	Mitochondrion					
+YPL082C	Nucleus	 Mitochondrion				
+YPL083C	Nucleus	 Mitochondrion				
+YPL084W	Endosome					
+YPL085W	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YPL086C	Nucleus					
+YPL087W	Nucleus	 Golgiapparatus	 Vacuole	 Endoplasmicreticulum		
+YPL088W						
+YPL089C	Nucleus					
+YPL090C	Nucleus	 Cytosol				
+YPL091W	Mitochondrion	 Nucleus	 Cytosol			
+YPL092W	Plasmamembrane					
+YPL093W	Nucleus					
+YPL094C	Nucleus	 Endoplasmicreticulum				
+YPL095C						
+YPL096W	Nucleus	 Mitochondrion	 Cytosol			
+YPL097W	Mitochondrion					
+YPL098C	Mitochondrion					
+YPL100W	Endosome	 Vacuole	 Cytosol			
+YPL101W	Nucleus					
+YPL102C						
+YPL104W	Mitochondrion					
+YPL105C	Mitochondrion					
+YPL106C						
+YPL107W	Mitochondrion					
+YPL108W						
+YPL109C	Mitochondrion					
+YPL110C						
+YPL111W	Cytosol	 Nucleus				
+YPL112C	Peroxisome					
+YPL113C						
+YPL114W						
+YPL115C						
+YPL116W	Nucleus					
+YPL118W	Mitochondrion					
+YPL119C						
+YPL120W	Vacuole	 Cytosol	 Endosome			
+YPL121C	Nucleus					
+YPL122C	Nucleus					
+YPL124W	Nucleus	 Cytoskeleton				
+YPL125W	Nucleus					
+YPL126W	Nucleus					
+YPL127C	Nucleus					
+YPL128C	Nucleus					
+YPL129W	Nucleus					
+YPL130W	Extracellular space					
+YPL131W	Nucleus	 Cytosol				
+YPL132W	Mitochondrion					
+YPL133C	Nucleus					
+YPL134C	Mitochondrion					
+YPL135C-A						
+YPL135W	Mitochondrion					
+YPL136W						
+YPL137C	Mitochondrion	 Endoplasmicreticulum				
+YPL138C	Cytosol	 Nucleus				
+YPL139C	Nucleus					
+YPL140C						
+YPL141C						
+YPL144W						
+YPL145C	Golgiapparatus					
+YPL146C	Nucleus					
+YPL147W	Peroxisome					
+YPL149W	Vacuole	 Cytosol				
+YPL150W						
+YPL151C	Nucleus					
+YPL152W						
+YPL153C	Nucleus	 Cytosol				
+YPL154C	Vacuole	 Mitochondrion				
+YPL155C	Mitochondrion	 Cytoskeleton				
+YPL156C						
+YPL157W	Nucleus					
+YPL158C						
+YPL159C	Mitochondrion					
+YPL160W						
+YPL161C	Nucleus					
+YPL162C	Vacuole					
+YPL163C	Vacuole					
+YPL164C	Nucleus					
+YPL166W	Nucleus					
+YPL169C	Nucleus					
+YPL170W	Endosome					
+YPL171C						
+YPL172C	Mitochondrion					
+YPL174C	Cytoskeleton					
+YPL175W	Nucleus	 Endoplasmicreticulum				
+YPL177C	Nucleus					
+YPL178W	Nucleus					
+YPL179W						
+YPL180W	Plasmamembrane	 Vacuole				
+YPL181W	Nucleus					
+YPL183W-A	Mitochondrion					
+YPL187W	Extracellular space					
+YPL188W	Mitochondrion					
+YPL189W						
+YPL190C	Nucleus					
+YPL191C						
+YPL192C	Nucleus	 Cytoskeleton	 Endoplasmicreticulum			
+YPL193W	Nucleus					
+YPL194W	Nucleus					
+YPL195W	Golgiapparatus					
+YPL196W	Mitochondrion					
+YPL200W	Nucleus	 Endoplasmicreticulum				
+YPL201C	Nucleus	 Cytosol				
+YPL202C	Mitochondrion	 Nucleus				
+YPL203W	Nucleus	 Cytosol				
+YPL204W	Nucleus	 Cytoskeleton	 Plasmamembrane			
+YPL205C						
+YPL207W	Endoplasmicreticulum					
+YPL208W	Nucleus					
+YPL209C	Nucleus	 Cytoskeleton				
+YPL210C	Endoplasmicreticulum	 Nucleus				
+YPL211W	Nucleus					
+YPL212C	Nucleus					
+YPL213W	Nucleus					
+YPL214C	Cytosol					
+YPL215W	Mitochondrion					
+YPL216W	Nucleus					
+YPL217C	Nucleus	 Mitochondrion				
+YPL218W	Nucleus	 Golgiapparatus	 Endoplasmicreticulum			
+YPL219W	Nucleus					
+YPL220W	Cytosol					
+YPL221W	Endoplasmicreticulum	 Vacuole	 Nucleus			
+YPL222W	Mitochondrion					
+YPL224C	Mitochondrion					
+YPL226W	Nucleus	 Mitochondrion				
+YPL227C	Nucleus	 Endoplasmicreticulum				
+YPL228W	Nucleus					
+YPL229W						
+YPL231W	Mitochondrion	 Cytosol				
+YPL232W	Plasmamembrane	 Vacuole				
+YPL233W	Cytoskeleton	 Nucleus				
+YPL234C	Vacuole					
+YPL235W	Nucleus					
+YPL236C	Vacuole					
+YPL237W						
+YPL238C						
+YPL240C						
+YPL241C	Cytoskeleton					
+YPL242C	Cytoskeleton					
+YPL243W	Endoplasmicreticulum	 Nucleus				
+YPL244C	Endoplasmicreticulum	 Nucleus				
+YPL245W	Nucleus					
+YPL246C	Golgiapparatus					
+YPL247C	Nucleus					
+YPL248C	Nucleus					
+YPL249C	Cytosol	 Plasmamembrane	 Golgiapparatus			
+YPL249C-A	Cytosol					
+YPL250C						
+YPL251W						
+YPL252C	Mitochondrion					
+YPL253C	Cytoskeleton	 Nucleus				
+YPL254W	Nucleus					
+YPL255W	Cytoskeleton					
+YPL256C	Nucleus					
+YPL257W						
+YPL257W-B	Nucleus					
+YPL258C						
+YPL259C	Golgiapparatus					
+YPL260W	Nucleus					
+YPL262W	Mitochondrion	 Cytosol				
+YPL263C						
+YPL264C						
+YPL265W	Vacuole	 Plasmamembrane				
+YPL266W	Nucleus					
+YPL267W	Nucleus					
+YPL269W	Cytoskeleton	 Nucleus				
+YPL270W	Mitochondrion					
+YPL271W	Mitochondrion					
+YPL272C						
+YPL274W	Plasmamembrane	 Endoplasmicreticulum				
+YPL277C						
+YPL280W						
+YPR001W	Mitochondrion					
+YPR003C	Endoplasmicreticulum	 Nucleus				
+YPR004C	Mitochondrion					
+YPR005C						
+YPR006C	Mitochondrion					
+YPR007C	Nucleus					
+YPR008W	Nucleus					
+YPR010C	Nucleus					
+YPR010C-A						
+YPR011C	Mitochondrion					
+YPR014C						
+YPR015C						
+YPR016C	Nucleus					
+YPR017C	Cytosol					
+YPR018W	Nucleus					
+YPR019W	Nucleus					
+YPR020W	Mitochondrion					
+YPR021C	Mitochondrion					
+YPR023C	Nucleus					
+YPR025C	Nucleus	 Mitochondrion				
+YPR028W	Endoplasmicreticulum	 Nucleus	 Golgiapparatus			
+YPR029C	Golgiapparatus					
+YPR030W	Nucleus					
+YPR031W	Nucleus					
+YPR032W	Cytosol	 Plasmamembrane				
+YPR033C	Mitochondrion					
+YPR034W	Nucleus					
+YPR035W	Nucleus					
+YPR036W	Vacuole					
+YPR037C	Nucleus	 Endoplasmicreticulum				
+YPR040W	Nucleus					
+YPR041W	Cytosol					
+YPR042C						
+YPR045C	Nucleus					
+YPR046W	Nucleus					
+YPR047W	Mitochondrion					
+YPR048W	Mitochondrion					
+YPR049C	Vacuole					
+YPR051W	Nucleus					
+YPR052C	Nucleus					
+YPR054W	Mitochondrion					
+YPR055W	Plasmamembrane					
+YPR056W	Nucleus					
+YPR057W	Nucleus					
+YPR058W	Mitochondrion					
+YPR062W	Nucleus					
+YPR063C	Endoplasmicreticulum	 Nucleus				
+YPR065W	Nucleus					
+YPR066W						
+YPR067W	Mitochondrion					
+YPR068C	Nucleus					
+YPR069C	Nucleus					
+YPR070W	Nucleus					
+YPR071W	Endoplasmicreticulum	 Nucleus				
+YPR072W	Nucleus					
+YPR073C	Nucleus					
+YPR074C						
+YPR075C	Vacuole	 Plasmamembrane				
+YPR076W						
+YPR077C						
+YPR078C						
+YPR079W	Endosome	 Golgiapparatus				
+YPR081C						
+YPR082C	Nucleus					
+YPR083W	Mitochondrion					
+YPR084W						
+YPR085C	Nucleus					
+YPR086W	Nucleus					
+YPR088C	Endoplasmicreticulum					
+YPR091C	Nucleus	 Endoplasmicreticulum	 Vacuole			
+YPR093C	Nucleus					
+YPR094W	Nucleus					
+YPR095C	Mitochondrion	 Golgiapparatus				
+YPR096C						
+YPR097W	Mitochondrion					
+YPR099C						
+YPR100W	Mitochondrion					
+YPR101W	Nucleus					
+YPR102C	Nucleus	 Cytosol				
+YPR103W	Cytosol	 Endoplasmicreticulum	 Nucleus			
+YPR104C	Nucleus					
+YPR105C	Endoplasmicreticulum	 Nucleus	 Golgiapparatus			
+YPR106W						
+YPR107C	Nucleus	 Cytosol				
+YPR108W	Nucleus					
+YPR110C	Nucleus					
+YPR111W	Cytoskeleton					
+YPR112C	Nucleus					
+YPR113W	Endoplasmicreticulum	 Nucleus	 Mitochondrion	 Golgiapparatus		
+YPR114W	Endoplasmicreticulum	 Nucleus				
+YPR115W						
+YPR118W	Nucleus					
+YPR119W	Cytoskeleton	 Nucleus				
+YPR120C	Nucleus					
+YPR121W	Extracellular space					
+YPR122W						
+YPR123C						
+YPR124W	Nucleus	 Plasmamembrane				
+YPR125W	Mitochondrion					
+YPR126C						
+YPR128C	Peroxisome					
+YPR129W						
+YPR130C						
+YPR132W	Cytosol					
+YPR133C	Nucleus					
+YPR134W	Mitochondrion					
+YPR135W	Nucleus					
+YPR136C						
+YPR137C-A	Nucleus					
+YPR137C-B	Nucleus					
+YPR137W	Nucleus					
+YPR138C	Plasmamembrane					
+YPR141C	Cytoskeleton	 Nucleus				
+YPR143W	Nucleus					
+YPR144C	Cytosol	 Nucleus				
+YPR145W						
+YPR148C						
+YPR149W	Endoplasmicreticulum	 Plasmamembrane	 Mitochondrion			
+YPR152C	Nucleus					
+YPR154W	Cytoskeleton	 Nucleus				
+YPR155C	Mitochondrion					
+YPR156C	Plasmamembrane	 Vacuole				
+YPR157W						
+YPR159W	Plasmamembrane	 Endoplasmicreticulum	 Golgiapparatus	 Nucleus		
+YPR160C-A						
+YPR160W						
+YPR161C	Nucleus					
+YPR162C	Nucleus					
+YPR163C						
+YPR164W	Nucleus					
+YPR165W	Plasmamembrane	 Endosome	 Peroxisome	 Mitochondrion	 Golgiapparatus	
+YPR167C						
+YPR168W	Nucleus					
+YPR169W	Nucleus					
+YPR171W	Plasmamembrane	 Cytoskeleton				
+YPR172W	Nucleus					
+YPR173C	Endosome	 Endoplasmicreticulum				
+YPR174C	Cytoskeleton	 Nucleus				
+YPR175W	Nucleus					
+YPR176C						
+YPR177C						
+YPR178W	Nucleus					
+YPR179C	Nucleus	 Cytosol				
+YPR180W	Nucleus	 Cytosol				
+YPR181C	Golgiapparatus	 Nucleus	 Endoplasmicreticulum			
+YPR182W	Nucleus					
+YPR183W	Endoplasmicreticulum	 Nucleus	 Mitochondrion			
+YPR184W	Mitochondrion	 Nucleus				
+YPR185W						
+YPR187W	Nucleus					
+YPR188C	Cytoskeleton					
+YPR189W	Nucleus					
+YPR190C	Nucleus					
+YPR191W	Mitochondrion					
+YPR193C						
+YPR194C	Golgiapparatus	 Plasmamembrane	 Peroxisome			
+YPR198W	Plasmamembrane					
+YPR201W	Plasmamembrane					
+YPR203W						
